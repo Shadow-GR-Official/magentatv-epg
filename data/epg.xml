@@ -1139,27 +1139,27 @@
     <desc lang="el">Επεισόδιο: Θα με δεις και θα πάθεις ατύχημα. Η Σάντρα ετοιμάζεται για τη πρώτη της συνέντευξη για δουλειά, ενώ η Μπέλα οδεύει σε συνάντηση προκειμένου να πουλήσει το μυθιστόρημά της. Κι ενώ όλα προμηνύονται θετικά, η Μπέλα επιστρέφει με τον Χρήστο, το παρά λίγο... τροχαίο της!</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261203210000 +0200" stop="20261203220000 +0200" channel="XTV100001262">
+  <programme start="20261203210000 +0200" stop="20261203221500 +0200" channel="XTV100001262">
     <title lang="el">Μπαμπά, Σ' Αγαπώ Κ2 Ε10</title>
     <desc lang="el">Επεισόδιο: Όπου μαζευόμαστε για να κάνουμε γιορτή. Τρία Μπαμπαδάκια, τρεις υπέροχες σύντροφοι, ένα εστιατόριο. Η βραδιά ίσως θα ήταν μαγική αν δεν είχαν βρεθεί όλοι στο ίδιο εστιατόριο και δεν μπλέκονταν ο ένας στα πόδια του άλλου...</desc>
     <category lang="el">Οικογενειακή</category>
   </programme>
-  <programme start="20261203220000 +0200" stop="20261203233000 +0200" channel="XTV100001262">
+  <programme start="20261203221500 +0200" stop="20261203235000 +0200" channel="XTV100001262">
     <title lang="el">Μια Γυναίκα Ε18</title>
     <desc lang="el">Η Ελισσάβετ επισκέπτεται το νοσοκομείο για να δει τη Μαρίνα. Εκείνη αρνείται τη συνάντηση κι η Ελισσάβετ αποκαρδιώνεται. Ο Κυριάκος, της ζητά να εξεταστεί σαν πιθανή δότρια, χωρίς όμως να της εκθέσει την κατάσταση της Μαρίνας.</desc>
     <category lang="el">Δραματική</category>
   </programme>
-  <programme start="20261203233000 +0200" stop="20261204013000 +0200" channel="XTV100001262">
+  <programme start="20261203235000 +0200" stop="20261204020000 +0200" channel="XTV100001262">
     <title lang="el">Safe Sex</title>
     <desc lang="el">Σπονδυλωτή ταινία, αποτελούμενη από οκτώ παράλληλες ερωτικές ιστορίες, που διαδραματίζονται στην Αθήνα του 1999. (96')</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261204013000 +0200" stop="20261204023000 +0200" channel="XTV100001262">
+  <programme start="20261204020000 +0200" stop="20261204030000 +0200" channel="XTV100001262">
     <title lang="el">Tracker Κ3 Ε18</title>
     <desc lang="el">ΠΡΕΜΙΕΡΑ. Επεισόδιο: Alaskan Wild. Ο Κόλτερ μπλέκει σε μια τεταμένη υπόθεση με την εξαφάνιση των γονιών ενός εφήβου.</desc>
     <category lang="el">Δραματική</category>
   </programme>
-  <programme start="20261204023000 +0200" stop="20261204034500 +0200" channel="XTV100001262">
+  <programme start="20261204030000 +0200" stop="20261204034500 +0200" channel="XTV100001262">
     <title lang="el">Αυτή η Νύχτα Μένει Ε54 (Ε)</title>
     <desc lang="el">Ο Στέλιος παίρνει πρωτοβουλίες που τον οδηγούν να ξαναγυρίσει στις μέρες του θανάτου της Μαρίνας.</desc>
     <category lang="el">Κοινωνική</category>
@@ -3069,35 +3069,80 @@
     <desc lang="el">Η πράκτορας Emily Byrne εξαφανίζεται μυστηριωδώς ενώ κυνηγά έναν διαβόητο serial killer και θεωρείται νεκρή για χρόνια. Όταν επιστρέφει ξαφνικά, χωρίς μνήμη για το τι της συνέβη, βρίσκεται αντιμέτωπη με μια σοκαριστική πραγματικότητα.</desc>
     <category lang="el">Αστυνομική</category>
   </programme>
-  <programme start="20261205040000 +0200" stop="20261205080000 +0200" channel="XTV100002365">
+  <programme start="20261205040000 +0200" stop="20261205060000 +0200" channel="XTV100002365">
     <title lang="el">Pure Action Show</title>
     <desc lang="el">Η εκπομπή αυτή αφορά αθλητικά γεγονότα και παρουσίαση αθλημάτων. Σε κάθε επεισόδιο θα παρουσιάζεται ξεχωριστό event που θα επικεντρώνεται στις καλύτερες στιγμές. Στόχος είναι να παρουσιάζονται όλες οι ιδιαιτερότητες κάθε αθλήματος.</desc>
     <category lang="el">Εκπομπή</category>
   </programme>
-  <programme start="20261205080000 +0200" stop="20261205120000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261205060000 +0200" stop="20261205100000 +0200" channel="XTV100002365">
+    <title lang="el">Action Σαββατοκύριακο</title>
+    <desc lang="el">Ο Δημήτρης Καμπουράκης και η Ντόνα Δρούτσα, για μια ακόμη τηλεοπτική σεζόν, παρουσιάζουν από νωρίς το πρωί όλα τα γεγονότα και τις εξελίξεις γύρω από την πολιτική, την οικονομία και την κοινωνία.</desc>
+    <category lang="el">Εκπομπή</category>
   </programme>
-  <programme start="20261205120000 +0200" stop="20261205160000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261205100000 +0200" stop="20261205110000 +0200" channel="XTV100002365">
+    <title lang="el">The Rookies</title>
+    <desc lang="el">Μια δημοφιλής και αγαπημένη αμερικάνικη σειρά, με ήρωες τρείς νεαρούς αστυνομικούς σε μια πόλη της Νότιας Καλιφόρνιας.</desc>
+    <category lang="el">Αστυνομική</category>
   </programme>
-  <programme start="20261205160000 +0200" stop="20261205200000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261205110000 +0200" stop="20261205130000 +0200" channel="XTV100002365">
+    <title lang="el">Άινμπο: Πριγκίπισσα του Αμαζονίου</title>
+    <desc lang="el">Μια νεαρή Ινδιάνα ζει στα βάθη του Αμαζονίου με τη φυλή της όταν ανακαλύπτει ότι ο τόπος της κινδυνεύει με καταστροφή. Αποφασισμένη να αναλάβει δράση, ξεκινά ένα επικίνδυνο ταξίδι μαζί με ένα κωμικό δίδυμο πνευματικών οδηγών. (81') (Μεταγλ.)</desc>
+    <category lang="el">Κιν. Σχεδίων</category>
   </programme>
-  <programme start="20261205200000 +0200" stop="20261206000000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261205130000 +0200" stop="20261205140000 +0200" channel="XTV100002365">
+    <title lang="el">Μεσημεριανό Δελτίο Ειδήσεων</title>
+    <desc lang="el">#ACTIONNEWS. Παρακολουθήστε τις ειδήσεις.</desc>
+    <category lang="el">Ειδήσεις</category>
   </programme>
-  <programme start="20261206000000 +0200" stop="20261206040000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261205140000 +0200" stop="20261205160000 +0200" channel="XTV100002365">
+    <title lang="el">Η Μία και εγώ: Η Ταινία</title>
+    <desc lang="el">Όταν η Μία επιστρέφει στο εξοχικό σπίτι της οικογένειάς της, ανακαλύπτει ότι ο φανταστικός κόσμος της Σεντοπίας απειλείται από έναν καταχθόνιο βάτραχο. Ο μόνος τρόπος να τον σταματήσει είναι να ενώσει τρία αρχαία πετράδια. (82') (Μεταγλ.)</desc>
+    <category lang="el">Οικογενειακή</category>
+  </programme>
+  <programme start="20261205160000 +0200" stop="20261205171500 +0200" channel="XTV100002365">
+    <title lang="el">The Rookies</title>
+    <desc lang="el">Μια δημοφιλής και αγαπημένη αμερικάνικη σειρά, με ήρωες τρείς νεαρούς αστυνομικούς σε μια πόλη της Νότιας Καλιφόρνιας.</desc>
+    <category lang="el">Αστυνομική</category>
+  </programme>
+  <programme start="20261205171500 +0200" stop="20261205175000 +0200" channel="XTV100002365">
+    <title lang="el">Χωρίς Χάρτη</title>
+    <desc lang="el">Το νέο travel show του Action24 ακολουθεί τον ακατάπαυστο εξερευνητή Δημήτρη Καρβέλη.</desc>
+    <category lang="el">Ψυχαγωγική Εκπομπή</category>
+  </programme>
+  <programme start="20261205175000 +0200" stop="20261205185000 +0200" channel="XTV100002365">
+    <title lang="el">Καλύτερα Αργά</title>
+    <desc lang="el">Διαφορετικές συνεντεύξεις, διαφορετικές προσεγγίσεις, διαφορετικές συζητήσεις. Ερωτήσεις και απαντήσεις εφ' όλης της ύλης με πρόσωπα που κυριαρχούν στην επικαιρότητα.</desc>
+    <category lang="el">Ψυχαγωγική Εκπομπή</category>
+  </programme>
+  <programme start="20261205185000 +0200" stop="20261205200000 +0200" channel="XTV100002365">
+    <title lang="el">Βραδινό Δελτίο Ειδήσεων</title>
+    <desc lang="el">Παρακολουθήστε τα κυριότερα γεγονότα από την ελληνική και διεθνή ειδησεογραφία.</desc>
+    <category lang="el">Ειδήσεις</category>
+  </programme>
+  <programme start="20261205200000 +0200" stop="20261205210000 +0200" channel="XTV100002365">
+    <title lang="el">Αστερόσκονη</title>
+    <desc lang="el">Ο στιχουργός Νίκος Γρίτσης και η ερμηνεύτρια Στεφανία Γατσάκου μας προσκαλούν στον μαγικό κόσμο των αγαπημένων μας τραγουδιών.</desc>
+    <category lang="el">Μουσική</category>
+  </programme>
+  <programme start="20261205210000 +0200" stop="20261205220000 +0200" channel="XTV100002365">
+    <title lang="el">The Rookies</title>
+    <desc lang="el">Μια δημοφιλής και αγαπημένη αμερικάνικη σειρά, με ήρωες τρείς νεαρούς αστυνομικούς σε μια πόλη της Νότιας Καλιφόρνιας.</desc>
+    <category lang="el">Αστυνομική</category>
+  </programme>
+  <programme start="20261205220000 +0200" stop="20261206000000 +0200" channel="XTV100002365">
+    <title lang="el">Love Stories in Sunflower Valley</title>
+    <desc lang="el">Μια δημοσιογραφική αποστολή οδηγεί την Κέιτ στη γενέτειρά της, όπου, μαζί με τον γοητευτικό συνάδελφό της, θα ανακαλύψει μια σειρά από συγκινητικές ιστορίες αγάπης. Θα έχει άραγε την τύχη να ζήσει και η ίδια κάτι τόσο δυνατό; (85')</desc>
+    <category lang="el">Ρομαντική Κομεντί</category>
+  </programme>
+  <programme start="20261206000000 +0200" stop="20261206010000 +0200" channel="XTV100002365">
+    <title lang="el">Αστερόσκονη</title>
+    <desc lang="el">Ο στιχουργός Νίκος Γρίτσης και η ερμηνεύτρια Στεφανία Γατσάκου μας προσκαλούν στον μαγικό κόσμο των αγαπημένων μας τραγουδιών.</desc>
+    <category lang="el">Μουσική</category>
+  </programme>
+  <programme start="20261206010000 +0200" stop="20261206020000 +0200" channel="XTV100002365">
+    <title lang="el">Absentia</title>
+    <desc lang="el">Η πράκτορας Emily Byrne εξαφανίζεται μυστηριωδώς ενώ κυνηγά έναν διαβόητο serial killer και θεωρείται νεκρή για χρόνια. Όταν επιστρέφει ξαφνικά, χωρίς μνήμη για το τι της συνέβη, βρίσκεται αντιμέτωπη με μια σοκαριστική πραγματικότητα.</desc>
+    <category lang="el">Αστυνομική</category>
   </programme>
   <programme start="20261207020000 +0200" stop="20261207030000 +0200" channel="XTV100002365">
     <title lang="el">Χωρίς Χάρτη</title>
@@ -30014,204 +30059,209 @@
     <desc lang="el">Επεισόδιο: Roy's Wedding. Η απρόσμενη παράσταση του Ρόι για τη Λάρα στον γάμο τους κάνει τον Τζιμ και την Παμ να ανακαλύψουν κάτι νέο ο ένας για τον άλλον.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205060000 +0200" stop="20261205064000 +0200" channel="XTV100002164">
+  <programme start="20261205060000 +0200" stop="20261205064500 +0200" channel="XTV100002164">
     <title lang="el">Bones Κ7 Ε6</title>
     <desc lang="el">Επεισόδιο: The Crack In The Code. Ένα κωδικοποιημένο μήνυμα γραμμένο με ανθρώπινο αίμα ανακαλύπτεται σε ένα εθνικό μνημείο.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205064000 +0200" stop="20261205072500 +0200" channel="XTV100002164">
+  <programme start="20261205064500 +0200" stop="20261205073000 +0200" channel="XTV100002164">
     <title lang="el">Bones Κ7 Ε7</title>
     <desc lang="el">Επεισόδιο: The Prisoner In The Pipe. Τα λείψανα ενός καταδίκου που είχε καταφέρει να αποδράσει ανακαλύπτονται στον υπόνομο μιας κατοικημένης περιοχής, αλλά η εξέταση των σωλήνων του υπονόμου δείχνει ότι ο φόνος έγινε μέσα στη φυλακή.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205072500 +0200" stop="20261205075000 +0200" channel="XTV100002164">
+  <programme start="20261205073000 +0200" stop="20261205075500 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε4</title>
     <desc lang="el">Επεισόδιο: The Griffin Equivalency. Γεμάτος αυτοπεποίθηση αφότου ανακηρύχθηκε Ένας από τους 30 κάτω των 30 που Κάνει Εντύπωση, του περιοδικού People, ο Ραζ την πέφτει στην Πένι και γίνεται απίστευτα αλαζόνας.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205075000 +0200" stop="20261205081000 +0200" channel="XTV100002164">
+  <programme start="20261205075500 +0200" stop="20261205081500 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε5</title>
     <desc lang="el">Επεισόδιο: The Euclid Alternative. Η παρέα παρεμβαίνει για να αναγκαστεί ο Σέλντον να ξεπεράσει τον φόβο του για την οδήγηση.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205081000 +0200" stop="20261205083000 +0200" channel="XTV100002164">
+  <programme start="20261205081500 +0200" stop="20261205084000 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε6</title>
     <desc lang="el">Επεισόδιο: The Cooper-Nowitzki Theorem. Ο Σέλντον και οι φίλοι του εκπλήσσονται όταν μια νεαρή φοιτήτρια νιώθει έλξη προς αυτόν.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205083000 +0200" stop="20261205085500 +0200" channel="XTV100002164">
+  <programme start="20261205084000 +0200" stop="20261205090000 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε7</title>
     <desc lang="el">Επεισόδιο: The Panty Piñata Polarization. Η Πένι αντεπιτίθεται όταν ο Σέλντον της απαγορεύει την είσοδο στο διαμέρισμα για μικρές παραβάσεις. Ο Χάουαρντ και ο Ραζ ψάχνουν για το σπίτι του America's Next Top Model.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205085500 +0200" stop="20261205091500 +0200" channel="XTV100002164">
+  <programme start="20261205090000 +0200" stop="20261205092500 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ8 Ε18</title>
     <desc lang="el">Επεισόδιο: Last Day in Florida. Όταν ο Ρόμπερτ Καλιφόρνια αποκαλύπτει ότι δεν του αρέσει καθόλου το επιχειρηματικό σχέδιο της Νέλι, ο Τζιμ προσπαθεί να σώσει τον Ντουάιτ από την απόλυση. Στο μεταξύ, ο Άντι μαθαίνει ότι η Έριν δεν θα ξαναέρθει στο Σκράντον.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205091500 +0200" stop="20261205094000 +0200" channel="XTV100002164">
+  <programme start="20261205092500 +0200" stop="20261205094500 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ8 Ε19</title>
     <desc lang="el">Επεισόδιο: Get the Girl. Ο Άντι παίρνει μια σημαντική απόφαση και κάνει ένα ταξίδι που θα του αλλάξει τη ζωή. Διασχίζει τη χώρα για να βρει την Έριν. Στο μεταξύ, η Νέλι έρχεται στο Σκράντον και προσπαθεί να πάρει τη θέση της διευθύντριας.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205094000 +0200" stop="20261205100500 +0200" channel="XTV100002164">
+  <programme start="20261205094500 +0200" stop="20261205101000 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ8 Ε20</title>
     <desc lang="el">Επεισόδιο: Welcome Party. Ο Ρόμπερτ αναγκάζει το γραφείο να κάνει ένα πάρτι καλωσορίσματος για τη Νέλι και οι οργανωτές προσπαθούν να το σαμποτάρουν.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205100500 +0200" stop="20261205103500 +0200" channel="XTV100002164">
+  <programme start="20261205101000 +0200" stop="20261205104500 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ8 Ε21</title>
     <desc lang="el">Επεισόδιο: Angry Andy. Ο Άντι επιστρέφει στο γραφείο μετά τη ρομαντική του προσπάθεια και σοκάρεται όταν καταλαβαίνει ότι ο ανδρισμός του βρίσκεται σε κίνδυνο.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205103500 +0200" stop="20261205110500 +0200" channel="XTV100002164">
+  <programme start="20261205104500 +0200" stop="20261205111000 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ8 Ε22</title>
     <desc lang="el">Επεισόδιο: Fundraiser. Ο άνεργος Άντι πηγαίνει απρόσκλητος σε μια φιλανθρωπική εκδήλωση για τον γερουσιαστή και καταλήγει να υιοθετήσει δώδεκα ανάπηρα σκυλάκια.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205110500 +0200" stop="20261205112500 +0200" channel="XTV100002164">
+  <programme start="20261205111000 +0200" stop="20261205113500 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ8 Ε23</title>
     <desc lang="el">Επεισόδιο: Turf War. Ο Ντουάιτ προσφέρει δωρεάν οικογενειακά πορτρέτα για το γραφείο. Ο Άντι επιστρέφει στην Dunder Mifflin ως επιστάτης, έχοντας οργανώσει ένα μυστικό σχέδιο.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205112500 +0200" stop="20261205115000 +0200" channel="XTV100002164">
+  <programme start="20261205113500 +0200" stop="20261205115500 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ8 Ε24</title>
     <desc lang="el">Επεισόδιο: Free Family Portrait Studio. Ποιος παίρνει τους πελάτες που έμειναν πίσω; Ο Άντι κάνει ένα διάλειμμα από το φλαμπάρισμα κερασιών και τη σύνθεση ροκ όπερας για να βάλει μπρος το σχέδιο της επιστροφής του στην Dunder Mifflin.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205115000 +0200" stop="20261205121500 +0200" channel="XTV100002164">
+  <programme start="20261205115500 +0200" stop="20261205122000 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ9 Ε1</title>
     <desc lang="el">Επεισόδιο: New Guys. Δύο νέοι υπάλληλοι έρχονται στο γραφείο.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205121500 +0200" stop="20261205124000 +0200" channel="XTV100002164">
+  <programme start="20261205122000 +0200" stop="20261205124500 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ9 Ε2</title>
     <desc lang="el">Επεισόδιο: Roy's Wedding. Η απρόσμενη παράσταση του Ρόι για τη Λάρα στον γάμο τους κάνει τον Τζιμ και την Παμ να ανακαλύψουν κάτι νέο ο ένας για τον άλλον.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205124000 +0200" stop="20261205130000 +0200" channel="XTV100002164">
+  <programme start="20261205124500 +0200" stop="20261205130500 +0200" channel="XTV100002164">
     <title lang="el">The Office US Κ9 Ε3</title>
     <desc lang="el">Επεισόδιο: Andy's Ancestry. Καθώς πλησιάζουν οι εξετάσεις για το δίπλωμά της στην οδήγηση, η Νέλι ζητά από την Παμ να κάνουν μαθήματα μαζί.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205130000 +0200" stop="20261205140000 +0200" channel="XTV100002164">
+  <programme start="20261205130500 +0200" stop="20261205140500 +0200" channel="XTV100002164">
     <title lang="el">Criminal Minds: Evolution Κ18 Ε2</title>
     <desc lang="el">Επεισόδιο: The Zookeeper. Η ομάδα βρίσκει βίντεο στον αδρανή λογαριασμό ενός δολοφόνου του δικτύου Σικάριους.</desc>
     <category lang="el">Αστυνομική</category>
   </programme>
-  <programme start="20261205140000 +0200" stop="20261205142500 +0200" channel="XTV100002164">
+  <programme start="20261205140500 +0200" stop="20261205143000 +0200" channel="XTV100002164">
     <title lang="el">The Simpsons Κ38 Ε1</title>
     <desc lang="el">Επεισόδιο: The Children's Book Job. Η Μαρτζ προσκαλεί μια συγγραφέα στην έκθεση βιβλίου.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205142500 +0200" stop="20261205144500 +0200" channel="XTV100002164">
+  <programme start="20261205143000 +0200" stop="20261205145000 +0200" channel="XTV100002164">
     <title lang="el">Bob's Burgers Κ16 Ε1</title>
     <desc lang="el">Επεισόδιο: Grand Pre-Pre-Pre-Opening. Ο Μπομπ και η Λίντα βρίσκονται μπροστά σε μια μεγάλη απόφαση που ξυπνά αναμνήσεις από τα εγκαίνια του εστιατορίου. Παράλληλα, τα παιδιά ξεκινούν ένα νέο μουσικό πρότζεκτ.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205144500 +0200" stop="20261205153000 +0200" channel="XTV100002164">
+  <programme start="20261205145000 +0200" stop="20261205153500 +0200" channel="XTV100002164">
     <title lang="el">The Resident Κ3 Ε20</title>
     <desc lang="el">Επεισόδιο: Burn It All Down. Όταν η κατάσταση του Ντέρεκ δείχνει να βελτιώνεται, εμφανίζεται μια σοβαρή επιπλοκή, που κάνει την Κιτ να φοβάται ότι ίσως είναι το τελευταίο θύμα της συγκάλυψης του Κέιν.</desc>
     <category lang="el">Δραματική</category>
   </programme>
-  <programme start="20261205153000 +0200" stop="20261205161500 +0200" channel="XTV100002164">
+  <programme start="20261205153500 +0200" stop="20261205162000 +0200" channel="XTV100002164">
     <title lang="el">The Resident Κ4 Ε1</title>
     <desc lang="el">Επεισόδιο: A Wedding, A Funeral. Μετά από μια μακρά αναμονή, ο Κόνραντ και η Νικ προετοιμάζονται για την ημέρα του γάμου τους με την υποστήριξη της οικογένειας και των φίλων τους.</desc>
     <category lang="el">Δραματική</category>
   </programme>
-  <programme start="20261205161500 +0200" stop="20261205170000 +0200" channel="XTV100002164">
+  <programme start="20261205162000 +0200" stop="20261205170500 +0200" channel="XTV100002164">
     <title lang="el">The Resident Κ4 Ε2</title>
     <desc lang="el">Επεισόδιο: Mina's Kangaroo Court. Όταν ένας ασθενής του Κέιν, ο οποίος είχε υποβληθεί σε χειρουργική επέμβαση κατ' επιλογήν, επιστρέφει με επιπλοκές, η Μίνα και ο Ράπτορ έρχονται σε σύγκρουση σχετικά με τον τρόπο που πρέπει να διαχειριστούν την κατάσταση.</desc>
     <category lang="el">Δραματική</category>
   </programme>
-  <programme start="20261205170000 +0200" stop="20261205172500 +0200" channel="XTV100002164">
+  <programme start="20261205170500 +0200" stop="20261205173000 +0200" channel="XTV100002164">
     <title lang="el">The Simpsons Κ4 Ε17</title>
     <desc lang="el">Επεισόδιο: Last Exit to Springfield. Η Λίζα χρειάζεται σιδεράκια κι ο κύριος Μπερνς αφαιρεί τα οδοντιατρικά από τα οφέλη των υπαλλήλων.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205172500 +0200" stop="20261205175000 +0200" channel="XTV100002164">
+  <programme start="20261205173000 +0200" stop="20261205175500 +0200" channel="XTV100002164">
     <title lang="el">The Simpsons Κ4 Ε18</title>
     <desc lang="el">Επεισόδιο: So It's Come to This: A Simpsons Clip Show. Ο Μπαρτ οδηγεί τον Χόμερ σε νοσηλεία κι η ζωή περνά μπροστά από τα μάτια του πριν πέσει σε κώμα.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205175000 +0200" stop="20261205181500 +0200" channel="XTV100002164">
+  <programme start="20261205175500 +0200" stop="20261205182000 +0200" channel="XTV100002164">
     <title lang="el">The Simpsons Κ4 Ε19</title>
     <desc lang="el">Επεισόδιο: The Front. Ο Μπαρτ κι η Λίζα γράφουν κινούμενα σχέδια και χρησιμοποιούν τον παππού για να τα υποβάλουν.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205181500 +0200" stop="20261205184000 +0200" channel="XTV100002164">
+  <programme start="20261205182000 +0200" stop="20261205184500 +0200" channel="XTV100002164">
     <title lang="el">The Simpsons Κ4 Ε20</title>
     <desc lang="el">Επεισόδιο: Whacking Day. Ο Μπάρι Γουάιτ βοηθά τη Λίζα να σώσει φίδια και ο Μπαρτ αποβάλλεται από το σχολείο.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205184000 +0200" stop="20261205190500 +0200" channel="XTV100002164">
+  <programme start="20261205184500 +0200" stop="20261205191000 +0200" channel="XTV100002164">
     <title lang="el">The Simpsons Κ4 Ε21</title>
     <desc lang="el">Επεισόδιο: Marge in Chains. Η Μαρτζ κλέβει και αποστέλλεται σε γυναικείες φυλακές, αφήνοντας την οικογένεια μόνη της.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205190500 +0200" stop="20261205193000 +0200" channel="XTV100002164">
+  <programme start="20261205191000 +0200" stop="20261205193000 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε2</title>
     <desc lang="el">Επεισόδιο: The Codpiece Topology. Όταν βλέπει την Πένι με άλλον, ο Λέοναρντ επιστρέφει στη Λέσλι Γουίνκλ, προς μεγάλη απογοήτευση του Σέλντον.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205193000 +0200" stop="20261205195000 +0200" channel="XTV100002164">
+  <programme start="20261205193000 +0200" stop="20261205195500 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε3</title>
     <desc lang="el">Επεισόδιο: The Barbarian Sublimation. Η Πένι εθίζεται σε ένα διαδικτυακό παιχνίδι βασισμένο στον κόσμο του Κόναν του Βάρβαρου και ζητάει επίμονα συμβουλές από τον Σέλντον.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205195000 +0200" stop="20261205201500 +0200" channel="XTV100002164">
+  <programme start="20261205195500 +0200" stop="20261205201500 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε4</title>
     <desc lang="el">Επεισόδιο: The Griffin Equivalency. Γεμάτος αυτοπεποίθηση αφότου ανακηρύχθηκε Ένας από τους 30 κάτω των 30 που Κάνει Εντύπωση, του περιοδικού People, ο Ραζ την πέφτει στην Πένι και γίνεται απίστευτα αλαζόνας.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205201500 +0200" stop="20261205203500 +0200" channel="XTV100002164">
+  <programme start="20261205201500 +0200" stop="20261205204000 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε5</title>
     <desc lang="el">Επεισόδιο: The Euclid Alternative. Η παρέα παρεμβαίνει για να αναγκαστεί ο Σέλντον να ξεπεράσει τον φόβο του για την οδήγηση.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205203500 +0200" stop="20261205210000 +0200" channel="XTV100002164">
+  <programme start="20261205204000 +0200" stop="20261205210000 +0200" channel="XTV100002164">
     <title lang="el">The Big Bang Theory Κ2 Ε6</title>
     <desc lang="el">Επεισόδιο: The Cooper-Nowitzki Theorem. Ο Σέλντον και οι φίλοι του εκπλήσσονται όταν μια νεαρή φοιτήτρια νιώθει έλξη προς αυτόν.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205210000 +0200" stop="20261205220500 +0200" channel="XTV100002164">
+  <programme start="20261205210000 +0200" stop="20261205215000 +0200" channel="XTV100002164">
     <title lang="el">9-1-1 Κ10 Ε4</title>
     <desc lang="el">Επεισόδιο: Imposter Syndrome. Η φιλία του Μπακ και του Έντι δοκιμάζεται.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205220500 +0200" stop="20261205225500 +0200" channel="XTV100002164">
+  <programme start="20261205215000 +0200" stop="20261205224000 +0200" channel="XTV100002164">
     <title lang="el">Paradise Κ1 Ε8</title>
     <desc lang="el">Επεισόδιο: The Man Who Kept the Secrets. Ο Ξαβιέ κι ο Ρόμπινσον πασχίζουν να βρουν τον δολοφόνο του προέδρου Μπράντφορντ πριν είναι αργά.</desc>
     <category lang="el">Δραματική</category>
   </programme>
-  <programme start="20261205225500 +0200" stop="20261205232000 +0200" channel="XTV100002164">
+  <programme start="20261205224000 +0200" stop="20261205231000 +0200" channel="XTV100002164">
     <title lang="el">American Horror Story Κ13 Ε5</title>
     <desc lang="el">Επεισόδιο: Date Night. Ένα άτομο από το παρελθόν του Μπεν θέλει να συναντηθούν ξανά.</desc>
     <category lang="el">Θρίλερ</category>
   </programme>
-  <programme start="20261205232000 +0200" stop="20261205235000 +0200" channel="XTV100002164">
+  <programme start="20261205231000 +0200" stop="20261205233500 +0200" channel="XTV100002164">
     <title lang="el">American Horror Story Κ13 Ε6</title>
     <desc lang="el">Επεισόδιο: The Return of Devil's Night. Ενώ μια αθέατη απειλή πλησιάζει, οι μάγισσες της Ακαδημίας στρέφονται προς την ξεχασμένη μαγεία.</desc>
     <category lang="el">Θρίλερ</category>
   </programme>
-  <programme start="20261205235000 +0200" stop="20261206003500 +0200" channel="XTV100002164">
+  <programme start="20261205233500 +0200" stop="20261206002000 +0200" channel="XTV100002164">
     <title lang="el">9-1-1: Nashville Κ2 Ε4</title>
     <desc lang="el">Επεισόδιο: In Cold Blood. Νέα διευθύντρια στο τηλεφωνικό κέντρο.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261206003500 +0200" stop="20261206010000 +0200" channel="XTV100002164">
+  <programme start="20261206002000 +0200" stop="20261206004500 +0200" channel="XTV100002164">
     <title lang="el">The Simpsons Κ38 Ε1</title>
     <desc lang="el">Επεισόδιο: The Children's Book Job. Η Μαρτζ προσκαλεί μια συγγραφέα στην έκθεση βιβλίου.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261206010000 +0200" stop="20261206012000 +0200" channel="XTV100002164">
+  <programme start="20261206004500 +0200" stop="20261206011000 +0200" channel="XTV100002164">
     <title lang="el">Bob's Burgers Κ16 Ε1</title>
     <desc lang="el">Επεισόδιο: Grand Pre-Pre-Pre-Opening. Ο Μπομπ και η Λίντα βρίσκονται μπροστά σε μια μεγάλη απόφαση που ξυπνά αναμνήσεις από τα εγκαίνια του εστιατορίου. Παράλληλα, τα παιδιά ξεκινούν ένα νέο μουσικό πρότζεκτ.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261206012000 +0200" stop="20261206020500 +0200" channel="XTV100002164">
+  <programme start="20261206011000 +0200" stop="20261206015500 +0200" channel="XTV100002164">
     <title lang="el">The Resident Κ4 Ε3</title>
     <desc lang="el">Επεισόδιο: The Accidental Patient. Όταν ο Κέιν προσπαθεί να γίνει ήρωας σε μια σκηνή τροχαίου ατυχήματος, παρασύρεται από ένα αυτοκίνητο, γεγονός που κάνει τους γιατρούς του Τσάστεϊν να παραμερίσουν τα προσωπικά τους ζητήματα προκειμένου να προσπαθήσουν να του σώσουν τη ζωή. Ο Κόνραντ και η Νικ συνεργάζονται για ένα από τα θύματα.</desc>
+    <category lang="el">Δραματική</category>
+  </programme>
+  <programme start="20261206015500 +0200" stop="20261206024000 +0200" channel="XTV100002164">
+    <title lang="el">The Resident Κ4 Ε4</title>
+    <desc lang="el">Επεισόδιο: Moving On and Mother Hens. Το προσωπικό του Τσάστεϊν συνεργάζεται για να διαγνώσει μια μητέρα και μια κόρη, οι οποίες έρχονται και οι δύο με συμπτώματα που δυσκολεύουν τον προσδιορισμό της πάθησής τους. Ο Ντέβον διαχειρίζεται μια απροσδόκητη επίσκεψη από τη μητέρα του.</desc>
     <category lang="el">Δραματική</category>
   </programme>
   <programme start="20261207014500 +0200" stop="20261207023000 +0200" channel="XTV100002164">
@@ -31289,92 +31339,92 @@
     <desc lang="el">Επεισόδιο: I, Witness. Ο Castle αναλαμβάνει να αποκαλύψει εάν ο σύζυγος μιας πελάτισσας διατηρεί εξωσυζυγική σχέση, αλλά η υπόθεση παίρνει συγκλονιστική τροπή όταν ο Castle γίνεται αυτόπτης μάρτυρας της δολοφονίας της πελάτισσάς του από τον άντρα της.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205060000 +0200" stop="20261205065000 +0200" channel="XTV100002107">
+  <programme start="20261205060000 +0200" stop="20261205064500 +0200" channel="XTV100002107">
     <title lang="el">Station 19 Κ5 Ε1</title>
     <desc lang="el">Επεισόδιο: Phoenix from the Flame. Σχέσεις δοκιμάζονται στο Station 19 μετά τις πράξεις του Sullivan στον γάμο των Maya και Carina, οι οποίες βάζουν σε κίνδυνο τον γάμο του με την Andy.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205065000 +0200" stop="20261205073500 +0200" channel="XTV100002107">
+  <programme start="20261205064500 +0200" stop="20261205073000 +0200" channel="XTV100002107">
     <title lang="el">Station 19 Κ5 Ε2</title>
     <desc lang="el">Επεισόδιο: Can't Feel My Face. Η σχέση των Andy και Sullivan συνεχίζει να δοκιμάζεται. Στο μεταξύ, ο Emmett ακολουθεί τους Dean και Vic σε ένα περιστατικό ψυχικής υγείας και η Μάγια περνά λίγο χρόνο με τον εαυτό της.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205073500 +0200" stop="20261205082000 +0200" channel="XTV100002107">
+  <programme start="20261205073000 +0200" stop="20261205082000 +0200" channel="XTV100002107">
     <title lang="el">Station 19 Κ5 Ε3</title>
     <desc lang="el">Επεισόδιο: Too Darn Hot. Όταν ένας καύσωνας χτυπά το Σιάτλ, ο Station 19 μετατρέπεται σε κέντρο δροσιάς και προκαλείται χάος με τους ντόπιους που δεν είναι συνηθισμένοι στις ακραίες θερμοκρασίες. Η Andy μετανιώνει για κάτι και γίνεται φίλη με τον Theo.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205082000 +0200" stop="20261205090000 +0200" channel="XTV100002107">
+  <programme start="20261205082000 +0200" stop="20261205090500 +0200" channel="XTV100002107">
     <title lang="el">Station 19 Κ5 Ε4</title>
     <desc lang="el">Επεισόδιο: 100% or Nothing. Η Diane επιστρέφει για να βοηθήσει με την εκπαίδευση της ομάδας Crisis One των πυροσβεστών των Station 19 και Station 23. Η Andy και ο Sullivan συνεχίζουν να είναι στα μαχαίρια και ο Jack βοηθά έναν νεαρό αυτιστικό σε ένα αστικό λεωφορείο.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205090000 +0200" stop="20261205094500 +0200" channel="XTV100002107">
+  <programme start="20261205090500 +0200" stop="20261205095000 +0200" channel="XTV100002107">
     <title lang="el">Station 19 Κ5 Ε5</title>
     <desc lang="el">Επεισόδιο: Things We Lost in the Fire. Όταν ο Theo και η Vic περνούν κρίση στη σχέση τους, η Vic αναγκάζεται να αντιμετωπίσει τα συναισθήματά της για τη δέσμευση.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205094500 +0200" stop="20261205103000 +0200" channel="XTV100002107">
+  <programme start="20261205095000 +0200" stop="20261205103500 +0200" channel="XTV100002107">
     <title lang="el">Castle Κ7 Ε9</title>
     <desc lang="el">Επεισόδιο: Last Action Hero. Όταν ο πρωταγωνιστής της αγαπημένης ταινίας δράσης του Castle από τη δεκαετία του '80 δολοφονείται, ο Castle και η Beckett εισχωρούν στο μυστικό παρελθόν του θύματος και κυνηγούν τον δολοφόνο του με τη βοήθεια κάποιων ηλικιωμένων ηρώων δράσης.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205103000 +0200" stop="20261205111500 +0200" channel="XTV100002107">
+  <programme start="20261205103500 +0200" stop="20261205112000 +0200" channel="XTV100002107">
     <title lang="el">Castle Κ7 Ε10</title>
     <desc lang="el">Επεισόδιο: Bad Santa. Όταν ένας γιατρός πυροβολείται στη μέση του δρόμου, ο Castle και η Beckett γρήγορα ανακαλύπτουν ότι το θύμα ήταν γιατρός μιας μαφιόζικης οικογένειας της οποίας ηγείται ένας παλιός φίλος του Castle.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205111500 +0200" stop="20261205120000 +0200" channel="XTV100002107">
+  <programme start="20261205112000 +0200" stop="20261205120500 +0200" channel="XTV100002107">
     <title lang="el">Castle Κ7 Ε11</title>
     <desc lang="el">Επεισόδιο: Castle, P.I. Όταν απαγορεύουν στον Castle την συνεργασία με την Kate Beckett ή με το Τμήμα, αυτός αποκτά άδεια ιδιωτικού ντετέκτιβ και εμφανίζεται απρόσκλητος στον τόπο του εγκλήματος που ερευνά η Beckett, ελπίζοντας να συνεργαστεί μαζί της.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205120000 +0200" stop="20261205124500 +0200" channel="XTV100002107">
+  <programme start="20261205120500 +0200" stop="20261205125000 +0200" channel="XTV100002107">
     <title lang="el">Castle Κ7 Ε12</title>
     <desc lang="el">Επεισόδιο: Private Eye Caramba! Όταν μια νεαρή Λατίνα ηθοποιός σαπουνόπερας δολοφονείται, η Beckett και η ομάδα ερευνούν μια υπόθεση γεμάτη υπερβολή και ίντριγκα, όπως άλλωστε συμβαίνει σε κάθε σαπουνόπερα.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205124500 +0200" stop="20261205133000 +0200" channel="XTV100002107">
+  <programme start="20261205125000 +0200" stop="20261205133500 +0200" channel="XTV100002107">
     <title lang="el">Castle Κ7 Ε13</title>
     <desc lang="el">Επεισόδιο: I, Witness. Ο Castle αναλαμβάνει να αποκαλύψει εάν ο σύζυγος μιας πελάτισσας διατηρεί εξωσυζυγική σχέση, αλλά η υπόθεση παίρνει συγκλονιστική τροπή όταν ο Castle γίνεται αυτόπτης μάρτυρας της δολοφονίας της πελάτισσάς του από τον άντρα της.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205133000 +0200" stop="20261205141500 +0200" channel="XTV100002107">
+  <programme start="20261205133500 +0200" stop="20261205141500 +0200" channel="XTV100002107">
     <title lang="el">The Mentalist Κ6 Ε21</title>
     <desc lang="el">Επεισόδιο: Black Hearts. Ο επικεφαλής μιας σπείρας απαγωγών αναζητείται από τον Τζέιν και τη Λίζμπον, καθώς ο χρόνος των θυμάτων τελειώνει.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205141500 +0200" stop="20261205145500 +0200" channel="XTV100002107">
+  <programme start="20261205141500 +0200" stop="20261205150000 +0200" channel="XTV100002107">
     <title lang="el">The Mentalist Κ6 Ε22</title>
     <desc lang="el">Επεισόδιο: Blue Bird. Ένα νέο στοιχείο σε μια παλιά υπόθεση έρχεται στην επιφάνεια, αναγκάζοντας τη Λίζμπον να αναβάλει τα σχέδιά της για μετακόμιση.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205145500 +0200" stop="20261205154000 +0200" channel="XTV100002107">
+  <programme start="20261205150000 +0200" stop="20261205154500 +0200" channel="XTV100002107">
     <title lang="el">The Mentalist Κ7 Ε1</title>
     <desc lang="el">Επεισόδιο: Nothing But Blue Skies... Ο Τζέιν και η Λίζμπον είναι μαζί στην πρεμιέρα του τελευταίου κύκλου.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205154000 +0200" stop="20261205162500 +0200" channel="XTV100002107">
+  <programme start="20261205154500 +0200" stop="20261205163000 +0200" channel="XTV100002107">
     <title lang="el">The Mentalist Κ7 Ε2</title>
     <desc lang="el">Επεισόδιο: The Greybar Hotel. Η Λίζμπον μπαίνει στη φυλακή ως μυστική πράκτορας για να εξαρθρώσει μια σπείρα κλοπής αυτοκινήτων.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205162500 +0200" stop="20261205171000 +0200" channel="XTV100002107">
+  <programme start="20261205163000 +0200" stop="20261205171500 +0200" channel="XTV100002107">
     <title lang="el">The Mentalist Κ7 Ε3</title>
     <desc lang="el">Επεισόδιο: Orange Blossom Ice Cream. Η Μορένα Μπακαρίν επιστρέφει ως σαγηνευτική Έρικα Φλιν.</desc>
     <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261205171000 +0200" stop="20261205175500 +0200" channel="XTV100002107">
+  <programme start="20261205171500 +0200" stop="20261205180000 +0200" channel="XTV100002107">
     <title lang="el">Grey's Anatomy Κ21 Ε16</title>
     <desc lang="el">Επεισόδιο: Papa Was a Rollin' Son. Η Αμέλια πραγματοποιεί μια χειρουργική επέμβαση εγκεφάλου σε έναν νεαρό ασθενή.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205175500 +0200" stop="20261205184000 +0200" channel="XTV100002107">
+  <programme start="20261205180000 +0200" stop="20261205184500 +0200" channel="XTV100002107">
     <title lang="el">Grey's Anatomy Κ21 Ε17</title>
     <desc lang="el">Επεισόδιο: Love You Like a Love Song. Η μέρα γάμου της Τζο και του Λινκ έφτασε, μαζί με μερικούς επισκέπτες.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205184000 +0200" stop="20261205193000 +0200" channel="XTV100002107">
+  <programme start="20261205184500 +0200" stop="20261205193000 +0200" channel="XTV100002107">
     <title lang="el">Grey's Anatomy Κ21 Ε18</title>
     <desc lang="el">Επεισόδιο: How Do I Live. Οι ειδικευόμενοι ανυπομονούν για το δεύτερο έτος της ειδικότητάς τους.</desc>
     <category lang="el">Κοινωνική</category>
@@ -31389,34 +31439,39 @@
     <desc lang="el">Επεισόδιο: We Built This City. Αμερικάνικη κοινωνική σειρά που ακολουθεί την προσωπική και επαγγελματική ζωή πέντε γιατρών, οι οποίοι ξεκινούν τη σταδιοδρομία τους ως μαθητευόμενοι χειρουργοί σε ένα αναγνωρισμένο νοσοκομείο.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205210000 +0200" stop="20261205220500 +0200" channel="XTV100002107">
+  <programme start="20261205210000 +0200" stop="20261205215000 +0200" channel="XTV100002107">
     <title lang="el">Grey's Anatomy Κ23 Ε4</title>
     <desc lang="el">Επεισόδιο: Love on the Brain. Η Τζο συμμετέχει σε μια ομάδα υποστήριξης για το τραύμα τοκετού.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261205220500 +0200" stop="20261205225000 +0200" channel="XTV100002107">
+  <programme start="20261205215000 +0200" stop="20261205223500 +0200" channel="XTV100002107">
     <title lang="el">All's Fair Κ1 Ε3</title>
     <desc lang="el">Επεισόδιο: I Want Revenge. Στη δουλειά, ένας τοξικός γάμος αφήνει πληγές. Εκτός δουλειάς, η Αλούρα φροντίζει τις δικές της.</desc>
     <category lang="el">Δικαστική</category>
   </programme>
-  <programme start="20261205225000 +0200" stop="20261205235500 +0200" channel="XTV100002107">
+  <programme start="20261205223500 +0200" stop="20261205234000 +0200" channel="XTV100002107">
     <title lang="el">The Secret Lives of Mormon Wives Κ3 Ε11</title>
     <desc lang="el">Επεισόδιο: Reunion. Έφτασε η εποχή για την πιο δραματική επανένωση μέχρι σήμερα!</desc>
     <category lang="el">Ριάλιτι</category>
   </programme>
-  <programme start="20261205235500 +0200" stop="20261206004000 +0200" channel="XTV100002107">
+  <programme start="20261205234000 +0200" stop="20261206002500 +0200" channel="XTV100002107">
     <title lang="el">Top Chef Κ22 Ε14</title>
     <desc lang="el">Επεισόδιο: Viva Milano! Για την τελευταία τους δοκιμασία στη σεζόν, οι τρεις φιναλίστ σεφ πρέπει να δημιουργήσουν το καλύτερο γεύμα τεσσάρων πιάτων που έχουν φτιάξει ποτέ.</desc>
     <category lang="el">Ριάλιτι</category>
   </programme>
-  <programme start="20261206004000 +0200" stop="20261206012500 +0200" channel="XTV100002107">
+  <programme start="20261206002500 +0200" stop="20261206011000 +0200" channel="XTV100002107">
     <title lang="el">Chicago Fire Κ14 Ε14</title>
     <desc lang="el">Επεισόδιο: Hit and Run. Ο Severide εντοπίζει έναν απερίσκεπτο οδηγό. Ένα μέλος του Σταθμού 51 αντιμετωπίζει μια κρίσιμη απόφαση.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
-  <programme start="20261206012500 +0200" stop="20261206021000 +0200" channel="XTV100002107">
+  <programme start="20261206011000 +0200" stop="20261206015000 +0200" channel="XTV100002107">
     <title lang="el">Chicago Med Κ10 Ε13</title>
     <desc lang="el">Επεισόδιο: Take a Look in the Mirror. Οι ικανότητες καθοδήγησης της Lenox δοκιμάζονται. Η αυτοκαταστροφική συμπεριφορά του Ripley συνεχίζει να κλιμακώνεται.</desc>
+    <category lang="el">Κοινωνική</category>
+  </programme>
+  <programme start="20261206015000 +0200" stop="20261206023500 +0200" channel="XTV100002107">
+    <title lang="el">Chicago Med Κ10 Ε14</title>
+    <desc lang="el">Επεισόδιο: Acid Test. Το Gaffney δέχεται επίσκεψη από έναν εκπρόσωπο του Εθνικού Συμβουλίου Διαπίστευσης Νοσοκομείων.</desc>
     <category lang="el">Κοινωνική</category>
   </programme>
   <programme start="20261207020000 +0200" stop="20261207024500 +0200" channel="XTV100002107">
@@ -40410,7 +40465,7 @@
     <category lang="el">Εκπομπή</category>
   </programme>
   <programme start="20261203195000 +0200" stop="20261203210000 +0200" channel="XTV100003510">
-    <title lang="el">Kontra News</title>
+    <title lang="el">Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
     <desc lang="el">Παρακολουθήστε καθημερινά τις σημαντικότερες ειδήσεις από την Ελλάδα και τον κόσμο και με αποκλειστικές συνεντεύξεις, με άποψη και σεβασμό προς τον τηλεθεατή.</desc>
     <category lang="el">Ειδήσεις</category>
   </programme>
@@ -40430,7 +40485,7 @@
     <category lang="el">Εκπομπή</category>
   </programme>
   <programme start="20261204011500 +0200" stop="20261204020000 +0200" channel="XTV100003510">
-    <title lang="el">Kontra News</title>
+    <title lang="el">Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
     <desc lang="el">Παρακολουθήστε καθημερινά τις σημαντικότερες ειδήσεις από την Ελλάδα και τον κόσμο και με αποκλειστικές συνεντεύξεις, με άποψη και σεβασμό προς τον τηλεθεατή.</desc>
     <category lang="el">Ειδήσεις</category>
   </programme>
@@ -40470,7 +40525,7 @@
     <category lang="el">Εκπομπή</category>
   </programme>
   <programme start="20261204195000 +0200" stop="20261204210000 +0200" channel="XTV100003510">
-    <title lang="el">Kontra News</title>
+    <title lang="el">Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
     <desc lang="el">Παρακολουθήστε καθημερινά τις σημαντικότερες ειδήσεις από την Ελλάδα και τον κόσμο και με αποκλειστικές συνεντεύξεις, με άποψη και σεβασμό προς τον τηλεθεατή.</desc>
     <category lang="el">Ειδήσεις</category>
   </programme>
@@ -40490,7 +40545,7 @@
     <category lang="el">Εκπομπή</category>
   </programme>
   <programme start="20261205011500 +0200" stop="20261205020000 +0200" channel="XTV100003510">
-    <title lang="el">Kontra News</title>
+    <title lang="el">Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
     <desc lang="el">Παρακολουθήστε καθημερινά τις σημαντικότερες ειδήσεις από την Ελλάδα και τον κόσμο και με αποκλειστικές συνεντεύξεις, με άποψη και σεβασμό προς τον τηλεθεατή.</desc>
     <category lang="el">Ειδήσεις</category>
   </programme>
@@ -40535,7 +40590,7 @@
     <category lang="el">Εκπομπή</category>
   </programme>
   <programme start="20261205193000 +0200" stop="20261205203000 +0200" channel="XTV100003510">
-    <title lang="el">Kontra News</title>
+    <title lang="el">Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
     <desc lang="el">Παρακολουθήστε καθημερινά τις σημαντικότερες ειδήσεις από την Ελλάδα και τον κόσμο και με αποκλειστικές συνεντεύξεις, με άποψη και σεβασμό προς τον τηλεθεατή.</desc>
     <category lang="el">Ειδήσεις</category>
   </programme>
@@ -46861,7 +46916,7 @@
   </programme>
   <programme start="20261204200000 +0200" stop="20261204210000 +0200" channel="XTV100001106">
     <title lang="el">Watch Next Κ6 Ε8</title>
-    <desc lang="el">ΠΡΕΜΙΕΡΑ. Ο Θοδωρής Κουτσογιαννόπουλος σας καλωσορίζει στο Watch Next, την πιο cinema friendly εκπομπή της ελληνικής τηλεόρασης, γεμάτη αφιερώματα, κινηματογραφικές προτάσεις και συζητήσεις με εκλεκτούς καλεσμένους από τον χώρο της 7ης τέχνης. Παραγωγή: MagentaTV. (45')</desc>
+    <desc lang="el">ΠΡΕΜΙΕΡΑ. Ο ηθοποιός Νικόλας Χαλκιαδάκης συζητά με τον Θοδωρή Κουτσογιαννόπουλο για την υποκριτική, τα τραύματα που μας τροφοδοτούν, τη θεατρική παράσταση 'The Dreamers' και τη βραβευμένη ταινία 'Το τρίγωνο της θλίψης'. Παραγωγή: MagentaTV. (45')</desc>
     <category lang="el">Ψυχαγωγική Εκπομπή</category>
   </programme>
   <programme start="20261204210000 +0200" stop="20261204225000 +0200" channel="XTV100001106">
@@ -46876,7 +46931,7 @@
   </programme>
   <programme start="20261205004500 +0200" stop="20261205013500 +0200" channel="XTV100001106">
     <title lang="el">Watch Next Κ6 Ε8</title>
-    <desc lang="el">Ο Θοδωρής Κουτσογιαννόπουλος σας καλωσορίζει στο Watch Next, την πιο cinema friendly εκπομπή της ελληνικής τηλεόρασης, γεμάτη αφιερώματα, κινηματογραφικές προτάσεις και συζητήσεις με εκλεκτούς καλεσμένους από τον χώρο της 7ης τέχνης. Παραγωγή: MagentaTV. (45')</desc>
+    <desc lang="el">Ο ηθοποιός Νικόλας Χαλκιαδάκης συζητά με τον Θοδωρή Κουτσογιαννόπουλο για την υποκριτική, τα τραύματα που μας τροφοδοτούν, τη θεατρική παράσταση 'The Dreamers' και τη βραβευμένη ταινία 'Το τρίγωνο της θλίψης'. Παραγωγή: MagentaTV. (45')</desc>
     <category lang="el">Ψυχαγωγική Εκπομπή</category>
   </programme>
   <programme start="20261205013500 +0200" stop="20261205030000 +0200" channel="XTV100001106">
@@ -62644,12 +62699,12 @@
     <desc lang="el">Επεισόδιο: Βόλτα στους Ώμους και Σκάλες. Μάθετε πόσοι τρόποι υπάρχουν για να ντροπιάσετε, να τραυματίσετε ή να γελοιοποιήσετε τον εαυτό σας κατεβαίνοντας σκάλες, κουβαλώντας κάποιον στους ώμους και ανεβαίνοντας σε σκάλα.</desc>
     <category lang="el">Επιστήμη - Μηχανική</category>
   </programme>
-  <programme start="20261205061500 +0200" stop="20261205065500 +0200" channel="XTV100001076">
+  <programme start="20261205061500 +0200" stop="20261205070000 +0200" channel="XTV100001076">
     <title lang="el">Στα Βάθη των Ωκεανών: Ειδική Έκδοση Ε3</title>
     <desc lang="el">Επεισόδιο: Στα Βάθη των Μεγάλων Λιμανιών. Τα λιμάνια πόλεων όπως η Ρώμη, το Λονδίνο και η Νέα Υόρκη κρύβουν μυστικά κάτω από τα κύματά τους για το πώς δημιουργήθηκαν. Προστατευμένα και προφυλαγμένα από τη θάλασσα, το πώς μετατράπηκαν σε υπερκατασκευές είναι μια ιστορία εφευρετικότητας, τραγωδίας, εξουσίας και ίντριγκας.</desc>
     <category lang="el">Επιστήμη - Μηχανική</category>
   </programme>
-  <programme start="20261205065500 +0200" stop="20261205074500 +0200" channel="XTV100001076">
+  <programme start="20261205070000 +0200" stop="20261205074500 +0200" channel="XTV100001076">
     <title lang="el">Στα Βάθη των Ωκεανών: Ειδική Έκδοση Ε4</title>
     <desc lang="el">Επεισόδιο: Αρχαίες Αυτοκρατορίες. Βαθιά κάτω από τους ωκεανούς του κόσμου βρίσκονται διασκορπισμένα απομεινάρια αρχαίων ναυαγίων. Καθώς απομακρύνουμε το νερό, αποκαλύπτεται μια παμπάλαια ιστορία επικών μαχών ανάμεσα σε αυτοκρατορίες που θέλησαν να κυριαρχήσουν στους ωκεανούς.</desc>
     <category lang="el">Επιστήμη - Μηχανική</category>
@@ -62719,12 +62774,12 @@
     <desc lang="el">Επεισόδιο: Συγκρούσεις στον Αεροδιάδρομο. Τρεις καταστροφικές συγκρούσεις σε αεροδιαδρόμους προκαλούν την ίδια απορία: Πώς μπορούν να καταλήξουν ταυτόχρονα δύο αεροπλάνα στον ίδιο αεροδιάδρομο;</desc>
     <category lang="el">Αληθινές Ιστορίες</category>
   </programme>
-  <programme start="20261205174500 +0200" stop="20261205183000 +0200" channel="XTV100001076">
+  <programme start="20261205174500 +0200" stop="20261205183500 +0200" channel="XTV100001076">
     <title lang="el">Αυτοκίνητα που Άλλαξαν την Ιστορία Κ1 Ε1</title>
     <desc lang="el">Επεισόδιο: Muscle Cars. Από αμάξια που μετέφεραν παράνομο αλκοόλ μέχρι τη Mustang, ανακαλύψτε πώς τα Muscle Cars έγιναν σύμβολα της αμερικανικής ελευθερίας και επανάστασης.</desc>
     <category lang="el">Επιστήμη - Μηχανική</category>
   </programme>
-  <programme start="20261205183000 +0200" stop="20261205192000 +0200" channel="XTV100001076">
+  <programme start="20261205183500 +0200" stop="20261205192000 +0200" channel="XTV100001076">
     <title lang="el">Απόλυτα Υπεραυτοκίνητα: Ειδική Έκδοση Κ2 Ε1</title>
     <desc lang="el">Επεισόδιο: Μια Ιστορία Δύο Θρύλων. Στην καρδιά της «La Terra dei Motori» στην Ιταλία, η θρυλική αντιπαλότητα της Ferrari και της Maserati καθοδηγεί τη στρατηγική τους καθώς αγωνίζονται προς ένα ηλεκτρικό μέλλον.</desc>
     <category lang="el">Επιστήμη - Μηχανική</category>
@@ -62739,42 +62794,42 @@
     <desc lang="el">Στο Λάος, ο φωτογράφος ανακαλύπτει μια χώρα με διαχρονικές παραδόσεις. Στη Λουάνγκ Ναμθά, οι Κμου μοιράζονται μαζί του δραστηριότητες όπως το ξεφλούδισμα του ρυζιού και το ψάρεμα, καθώς και τα γεύματά τους. Στη Λουάνγκ Πραμπάνγκ, αντικρίζει χρυσούς ναούς και σύγχρονους σιδηροδρόμους.</desc>
     <category lang="el">Τουριστικά - Ταξίδια</category>
   </programme>
-  <programme start="20261205201000 +0200" stop="20261205205500 +0200" channel="XTV100001076">
+  <programme start="20261205201000 +0200" stop="20261205210000 +0200" channel="XTV100001076">
     <title lang="el">Διάσωση στον Παγετό Κ11 Ε7</title>
     <desc lang="el">Επεισόδιο: Κύμα Ψύχους. Η ομάδα του Τζο Ρότζερ κινδυνεύει με αποτυχία όταν ο εξοπλισμός ρυμούλκησης σπάει λόγω του ακραίου ψύχους. Ο Μπγιορν καλείται να ανασύρει ένα ακινητοποιημένο αυτοκίνητο, αφού δύο τουρίστες βρέθηκαν κατά λάθος σε μια πίστα σκι.</desc>
     <category lang="el">Ριάλιτι</category>
   </programme>
-  <programme start="20261205205500 +0200" stop="20261205214500 +0200" channel="XTV100001076">
+  <programme start="20261205210000 +0200" stop="20261205215000 +0200" channel="XTV100001076">
     <title lang="el">Άμστερνταμ: Κεντρικός Σταθμός 24/7 Κ2 Ε1</title>
     <desc lang="el">Επεισόδιο: Τουριστικός Πόλος Έλξης. Ο Κεντρικός Σταθμός του Άμστερνταμ είναι η πύλη προς το Άμστερνταμ. Η Αλεξάντρα και η Γκούστα βοηθούν τους αλλοδαπούς τουρίστες. Οι υπεύθυνοι ασφαλείας και εξυπηρέτησης, Μένο και Μπαράν, αναζητούν κλέφτες αποσκευών.</desc>
     <category lang="el">Αληθινές Ιστορίες</category>
   </programme>
-  <programme start="20261205214500 +0200" stop="20261205223000 +0200" channel="XTV100001076">
+  <programme start="20261205215000 +0200" stop="20261205223500 +0200" channel="XTV100001076">
     <title lang="el">Άμστερνταμ: Κεντρικός Σταθμός 24/7 Κ2 Ε4</title>
     <desc lang="el">Επεισόδιο: Η Πρωτεύουσα του Χορού. Amsterdam Dance Event - το μεγαλύτερο φεστιβάλ ηλεκτρονικής μουσικής στον κόσμο που φέρνει 500.000 λάτρεις του χορού στην πόλη. Ενώ ο νυχτερινός ελεγκτής Έρολ ταξιδεύει με ένα ειδικό τρένο για ντιτζέι, το προσωπικό ασφαλείας, ο Μένο και ο Μπαράν είναι απασχολημένοι με έναν ταραχοποιό.</desc>
     <category lang="el">Αληθινές Ιστορίες</category>
   </programme>
-  <programme start="20261205223000 +0200" stop="20261205232000 +0200" channel="XTV100001076">
+  <programme start="20261205223500 +0200" stop="20261205232000 +0200" channel="XTV100001076">
     <title lang="el">Χαμένα Πλοία του Β' Παγκοσμίου Πολέμου Κ1 Ε3</title>
     <desc lang="el">Επεισόδιο: Lady Lex: Η Βασίλισσα των Κοραλλιών. Το USS Lexington, που συνέβαλε καθοριστικά στη γέννηση της ναυτικής αεροπορίας και νίκησε στην πρώτη ναυμαχία αεροπλανοφόρων του Β' ΠΠ, βυθίστηκε λίγες ώρες μετά από εχθρικά πυρά. Ογδόντα χρόνια μετά, το ερευνητικό σκάφος Petrel αναζητά το ναυάγιο και τα ιστορικά αεροσκάφη που χάθηκαν μαζί του.</desc>
     <category lang="el">Αληθινές Ιστορίες</category>
   </programme>
-  <programme start="20261205232000 +0200" stop="20261206000500 +0200" channel="XTV100001076">
+  <programme start="20261205232000 +0200" stop="20261206001000 +0200" channel="XTV100001076">
     <title lang="el">Β' Παγκόσμιος Πόλεμος: Μυστικά από Ψηλά Κ4 Ε6</title>
     <desc lang="el">Επεισόδιο: Επίθεση στο Περλ Χάρμπορ. 7 Δεκεμβρίου 1941: Η Ιαπωνία εξαπολύει αιφνιδιαστική επίθεση εναντίον του στόλου των ΗΠΑ, ο οποίος βρισκόταν αγκυροβολημένος στο νησί Οάχου της Χαβάης. Το ιαπωνικό πλήγμα πυροδοτεί δύο ώρες τρόμου που θα αλλάξουν την πορεία του Β' ΠΠ.</desc>
     <category lang="el">Ιστορικό - Πολεμικό</category>
   </programme>
-  <programme start="20261206000500 +0200" stop="20261206005500 +0200" channel="XTV100001076">
+  <programme start="20261206001000 +0200" stop="20261206005500 +0200" channel="XTV100001076">
     <title lang="el">Άμστερνταμ: Κεντρικός Σταθμός 24/7 Κ2 Ε1</title>
     <desc lang="el">Επεισόδιο: Τουριστικός Πόλος Έλξης. Ο Κεντρικός Σταθμός του Άμστερνταμ είναι η πύλη προς το Άμστερνταμ. Η Αλεξάντρα και η Γκούστα βοηθούν τους αλλοδαπούς τουρίστες. Οι υπεύθυνοι ασφαλείας και εξυπηρέτησης, Μένο και Μπαράν, αναζητούν κλέφτες αποσκευών.</desc>
     <category lang="el">Αληθινές Ιστορίες</category>
   </programme>
-  <programme start="20261206005500 +0200" stop="20261206014000 +0200" channel="XTV100001076">
+  <programme start="20261206005500 +0200" stop="20261206014500 +0200" channel="XTV100001076">
     <title lang="el">Άμστερνταμ: Κεντρικός Σταθμός 24/7 Κ2 Ε4</title>
     <desc lang="el">Επεισόδιο: Η Πρωτεύουσα του Χορού. Amsterdam Dance Event - το μεγαλύτερο φεστιβάλ ηλεκτρονικής μουσικής στον κόσμο που φέρνει 500.000 λάτρεις του χορού στην πόλη. Ενώ ο νυχτερινός ελεγκτής Έρολ ταξιδεύει με ένα ειδικό τρένο για ντιτζέι, το προσωπικό ασφαλείας, ο Μένο και ο Μπαράν είναι απασχολημένοι με έναν ταραχοποιό.</desc>
     <category lang="el">Αληθινές Ιστορίες</category>
   </programme>
-  <programme start="20261206014000 +0200" stop="20261206022500 +0200" channel="XTV100001076">
+  <programme start="20261206014500 +0200" stop="20261206023000 +0200" channel="XTV100001076">
     <title lang="el">Τραγωδία στον Αέρα - Ειδική Έρευνα Ε10</title>
     <desc lang="el">Επεισόδιο: Ακραίες Συνθήκες στον Βορρά. Τρεις πτήσεις συντρίβονται αφού αντιμετωπίζουν ακραίες συνθήκες στον ουρανό του μακρινού Βορρά και οι ερευνητές καλούνται να ανακαλύψουν την αιτία.</desc>
     <category lang="el">Αληθινές Ιστορίες</category>
@@ -64981,7 +65036,7 @@
   </programme>
   <programme start="20261205143000 +0200" stop="20261205163000 +0200" channel="XTV600000614">
     <title lang="el">Ποδόσφαιρο: Τσέλσι - Λίβερπουλ (Ζ)</title>
-    <desc lang="el">Premier League 2026/27. Η Premier League, η κορυφαία κατηγορία του αγγλικού ποδοσφαίρου που καθηλώνει εκατομμύρια φιλάθλους, αποκλειστικά στο Novasports! Απολαύστε τη συναρπαστική δράση του δημοφιλέστερου πρωταθλήματος ποδοσφαίρου παγκοσμίως.</desc>
+    <desc lang="el">Premier League 2026/27. Η Τσέλσι (8η-19β) και η Λίβερπουλ (3η-25β) συναντιούνται για τη 14η αγωνιστική και προέρχονται από νίκες με σκορ 2-1 στα εντός έδρας ματς με την Κρίσταλ Πάλας και τη Σάντερλαντ αντίστοιχα. Περιγραφή: Χρ. Σωτηρακόπουλος</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205163000 +0200" stop="20261205170000 +0200" channel="XTV600000614">
@@ -64991,7 +65046,7 @@
   </programme>
   <programme start="20261205170000 +0200" stop="20261205190000 +0200" channel="XTV600000614">
     <title lang="el">Ποδόσφαιρο: Μάντσεστερ Γιουνάιτεντ - Κόβεντρι (Ζ)</title>
-    <desc lang="el">Premier League 2026/27. Η Premier League, η κορυφαία κατηγορία του αγγλικού ποδοσφαίρου που καθηλώνει εκατομμύρια φιλάθλους, αποκλειστικά στο Novasports! Απολαύστε τη συναρπαστική δράση του δημοφιλέστερου πρωταθλήματος ποδοσφαίρου παγκοσμίως.</desc>
+    <desc lang="el">Premier League 2026/27. Η Μάντσεστερ Γ. (19η-8β), που παραμένει προτελευταία μετά την ήττα με 2-1 από τη Νιούκαστλ εκτός, και η Κόβεντρι (14η-15β), που νίκησε 2-0 την Ίπσουιτς εντός, συναντιούνται στη 14η αγωνιστική. Περιγραφή: Τ. Μπαϊρακτάρης</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205190000 +0200" stop="20261205193000 +0200" channel="XTV600000614">
@@ -65001,7 +65056,7 @@
   </programme>
   <programme start="20261205193000 +0200" stop="20261205213000 +0200" channel="XTV600000614">
     <title lang="el">Ποδόσφαιρο: Νότιγχαμ Φόρεστ - Μπράιτον (Ζ)</title>
-    <desc lang="el">Premier League 2026/27. Η Premier League, η κορυφαία κατηγορία του αγγλικού ποδοσφαίρου που καθηλώνει εκατομμύρια φιλάθλους, αποκλειστικά στο Novasports! Απολαύστε τη συναρπαστική δράση του δημοφιλέστερου πρωταθλήματος ποδοσφαίρου παγκοσμίως.</desc>
+    <desc lang="el">Premier League 2026/27. Η Νότιγχαμ Φόρεστ (15η-13β) και η Μπράιτον (4η-23β) έρχονται αντιμέτωπες στη 14η αγωνιστική της Premier League και προέρχονται από εκτός έδρας ισοπαλίες κόντρα στη Χαλ και την Μπόρνμουθ αντίστοιχα. Περιγραφή: Μ. Κατσαφάδος</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205213000 +0200" stop="20261205220000 +0200" channel="XTV600000614">
@@ -65376,7 +65431,7 @@
   </programme>
   <programme start="20261205193000 +0200" stop="20261205213000 +0200" channel="XTV600000609">
     <title lang="el">Ποδόσφαιρο: Άιντραχτ Φρανκφούρτης - Βέρντερ Βρέμης (Ζ)</title>
-    <desc lang="el">Bundesliga 2026/27. Το γερμανικό πρωτάθλημα της Bundesliga αποτελεί ένα από τα θεαματικότερα πρωταθλήματα της Ευρώπης και χαρακτηρίζεται από τον δυναμισμό, τα μεγάλα σκορ και τις αμφίρροπες αναμετρήσεις. Απολαύστε όλους τους αγώνες στα κανάλια Novasports!</desc>
+    <desc lang="el">Bundesliga 2026/27. Η Άιντραχτ (7η-16β) υποδέχεται τη Βέρντερ (6η-19β) στη 12η αγωνιστική, με τις δύο ομάδες να προέρχονται από ισοπαλίες στα ματς κόντρα στη Στουτγκάρδη εκτός 2-2 και την Γκλάντμπαχ εντός 3-3 αντίστοιχα. Περιγραφή: Γ. Παπαβασιλείου</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205213000 +0200" stop="20261205220000 +0200" channel="XTV600000609">
@@ -65386,7 +65441,7 @@
   </programme>
   <programme start="20261205220000 +0200" stop="20261206000000 +0200" channel="XTV600000609">
     <title lang="el">Ποδόσφαιρο: Μπρέντφορντ - Μάντσεστερ Σίτι (Ζ)</title>
-    <desc lang="el">Premier League 2026/27. Η Premier League, η κορυφαία κατηγορία του αγγλικού ποδοσφαίρου που καθηλώνει εκατομμύρια φιλάθλους, αποκλειστικά στο Novasports! Απολαύστε τη συναρπαστική δράση του δημοφιλέστερου πρωταθλήματος ποδοσφαίρου παγκοσμίως.</desc>
+    <desc lang="el">Premier League 2026/27. Η Μπρέντφορντ (6η-21β), που πήρε ισοπαλία 1-1 κόντρα στην Άρσεναλ εντός, και η Σίτι (2η-26β), που επέστρεψε στις νίκες επικρατώντας 2-0 της Λιντς εντός, έρχονται αντιμέτωπες στη 14η αγωνιστική. Περιγραφή: Ισ. Πρίντεζης</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261206000000 +0200" stop="20261206020000 +0200" channel="XTV600000609">
@@ -65771,7 +65826,7 @@
   </programme>
   <programme start="20261205170000 +0200" stop="20261205190000 +0200" channel="XTV600000608">
     <title lang="el">Ποδόσφαιρο: Λιντς - Ίπσουιτς (Ζ)</title>
-    <desc lang="el">Premier League 2026/27. Η Premier League, η κορυφαία κατηγορία του αγγλικού ποδοσφαίρου που καθηλώνει εκατομμύρια φιλάθλους, αποκλειστικά στο Novasports! Απολαύστε τη συναρπαστική δράση του δημοφιλέστερου πρωταθλήματος ποδοσφαίρου παγκοσμίως.</desc>
+    <desc lang="el">Premier League 2026/27. Η Λιντς (7η-20β) και η Ίπσουιτς (16η-12β) συναντιούνται για τη 14η αγωνιστική και προέρχονται από ήττες με σκορ 2-0 στα εκτός έδρας παιχνίδια κόντρα στη Μάντσεστερ Σίτι και την Κόβεντρι αντίστοιχα. Περιγραφή: Γ. Δούσκας</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205190000 +0200" stop="20261205200000 +0200" channel="XTV600000608">
@@ -65791,7 +65846,7 @@
   </programme>
   <programme start="20261205213000 +0200" stop="20261205233000 +0200" channel="XTV600000608">
     <title lang="el">Ποδόσφαιρο: Ανόβερο - Χέρτα Βερολίνου (Ζ)</title>
-    <desc lang="el">Bundesliga 2 2026-27. Παρακολουθείτε αγώνες της Bundesliga 2, της δεύτερης κατηγορίας του γερμανικού πρωταθλήματος ποδοσφαίρου. Στη διοργάνωση συμμετέχουν 18 σύλλογοι, ενώ πέρσι πρωταθλήτρια αναδείχθηκε η Σάλκε.</desc>
+    <desc lang="el">Bundesliga 2 2026-27. Το Ανόβερο (8ο-18β) φιλοξενεί τη Χέρτα (1η-37β) στη 14η αγωνιστική του πρωταθλήματος της δεύτερης κατηγορίας της Γερμανίας. Περιγραφή: Δ. Στρούμπος</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205233000 +0200" stop="20261206013000 +0200" channel="XTV600000608">
@@ -66401,7 +66456,7 @@
   </programme>
   <programme start="20261205173000 +0200" stop="20261205193000 +0200" channel="XTV600000601">
     <title lang="el">Ποδόσφαιρο: Βίλεμ - Φέγενορντ (Ζ)</title>
-    <desc lang="el">Eredivisie 2026-27. Απολαύστε τους αγώνες της ολλανδικής Eredivisie, μίας διοργάνωσης με δυναμικό κι επιθετικό στυλ παιχνιδιού που αναδεικνύει νέα ταλέντα και μελλοντικούς αστέρες του αθλήματος, αποκλειστικά στα κανάλια Novasports!</desc>
+    <desc lang="el">Eredivisie 2026-27. Η Βίλεμ (18η-4β) χρειάζεται βαθμούς για να ξεφύγει από την τελευταία θέση και συναντά στη 15η αγωνιστική της Eredivisie τη Φέγενορντ (6η-26β), που αναδείχθηκε  ισόπαλη 1-1 με τον Άγιαξ εντός έδρας. Περιγραφή: Ισ. Πρίντεζης</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205193000 +0200" stop="20261205200000 +0200" channel="XTV600000601">
@@ -66976,7 +67031,7 @@
   </programme>
   <programme start="20261205170000 +0200" stop="20261205184000 +0200" channel="XTV600000602">
     <title lang="el">Ποδόσφαιρο: Μπόρνμουθ - Χαλ (Ζ)</title>
-    <desc lang="el">Premier League 2026/27. Η Premier League, η κορυφαία κατηγορία του αγγλικού ποδοσφαίρου που καθηλώνει εκατομμύρια φιλάθλους, αποκλειστικά στο Novasports! Απολαύστε τη συναρπαστική δράση του δημοφιλέστερου πρωταθλήματος ποδοσφαίρου παγκοσμίως.</desc>
+    <desc lang="el">Premier League 2026/27. Η Μπόρνμουθ (5η-22β) και η Χαλ (10η-18β) έρχονται αντιμέτωπες στη 14η αγωνιστική της Premier League και προέρχονται από εντός έδρας ισοπαλίες απέναντι στην Μπράιτον και τη Νότιγχαμ Φόρεστ αντίστοιχα. Περιγραφή: Απ. Λάμπος</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205184000 +0200" stop="20261205193000 +0200" channel="XTV600000602">
@@ -66991,7 +67046,7 @@
   </programme>
   <programme start="20261205210000 +0200" stop="20261205230000 +0200" channel="XTV600000602">
     <title lang="el">Ποδόσφαιρο: Άλκμααρ - PSV Αϊντχόφεν (Ζ)</title>
-    <desc lang="el">Eredivisie 2026-27. Απολαύστε τους αγώνες της ολλανδικής Eredivisie, μίας διοργάνωσης με δυναμικό κι επιθετικό στυλ παιχνιδιού που αναδεικνύει νέα ταλέντα και μελλοντικούς αστέρες του αθλήματος, αποκλειστικά στα κανάλια Novasports!</desc>
+    <desc lang="el">Eredivisie 2026-27. Η Άλκμααρ (4η-27β) προέρχεται από ισοπαλία 1-1 με την Τσβόλε εκτός και υποδέχεται για τη 15η αγωνιστική την Άιντχoφεν (1η-32β), που επικράτησε άνετα με 4-0 της Γκο Αχέντ Ιγκλς εντός έδρας. Περιγραφή: Τ. Μπαϊρακτάρης</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205230000 +0200" stop="20261206000000 +0200" channel="XTV600000602">
@@ -67316,7 +67371,7 @@
   </programme>
   <programme start="20261205163000 +0200" stop="20261205183000 +0200" channel="XTV600000603">
     <title lang="el">Ποδόσφαιρο: Λεβερκούζεν - Γκλάντμπαχ (Ζ)</title>
-    <desc lang="el">Bundesliga 2026/27. Το γερμανικό πρωτάθλημα της Bundesliga αποτελεί ένα από τα θεαματικότερα πρωταθλήματα της Ευρώπης και χαρακτηρίζεται από τον δυναμισμό, τα μεγάλα σκορ και τις αμφίρροπες αναμετρήσεις. Απολαύστε όλους τους αγώνες στα κανάλια Novasports!</desc>
+    <desc lang="el">Bundesliga 2026/27. Η Λεβερκούζεν (5η-22β) πήρε τη νίκη με 2-1 στην έδρα της πρωτοπόρου Ντόρτμουντ και υποδέχεται στη 12η αγωνιστική την ουραγό Γκλάντμπαχ (18η-5β), που προέρχεται από ισοπαλία 3-3 με τη Βέρντερ εκτός. Περιγραφή: Ν. Τζουάννης</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205183000 +0200" stop="20261205193000 +0200" channel="XTV600000603">
@@ -67666,7 +67721,7 @@
   </programme>
   <programme start="20261205170000 +0200" stop="20261205190000 +0200" channel="XTV600000604">
     <title lang="el">Ποδόσφαιρο: Άστον Βίλα - Κρίσταλ Πάλας (Ζ)</title>
-    <desc lang="el">Premier League 2026/27. Η Premier League, η κορυφαία κατηγορία του αγγλικού ποδοσφαίρου που καθηλώνει εκατομμύρια φιλάθλους, αποκλειστικά στο Novasports! Απολαύστε τη συναρπαστική δράση του δημοφιλέστερου πρωταθλήματος ποδοσφαίρου παγκοσμίως.</desc>
+    <desc lang="el">Premier League 2026/27. Η Άστον Βίλα (12η-18β), που επέστρεψε στις νίκες επικρατώντας με 2-1 της Έβερτον εντός, και η Κρίσταλ Πάλας (20ή-7β), που θέλει να βάλει τέλος στο αρνητικό της σερί, συναντιούνται στη 14η αγωνιστική. Περιγραφή: Δ. Στρούμπος</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205190000 +0200" stop="20261205210000 +0200" channel="XTV600000604">
@@ -67996,7 +68051,7 @@
   </programme>
   <programme start="20261205163000 +0200" stop="20261205183000 +0200" channel="XTV600000605">
     <title lang="el">Ποδόσφαιρο: Λειψία - Μάιντς (Ζ)</title>
-    <desc lang="el">Bundesliga 2026/27. Το γερμανικό πρωτάθλημα της Bundesliga αποτελεί ένα από τα θεαματικότερα πρωταθλήματα της Ευρώπης και χαρακτηρίζεται από τον δυναμισμό, τα μεγάλα σκορ και τις αμφίρροπες αναμετρήσεις. Απολαύστε όλους τους αγώνες στα κανάλια Novasports!</desc>
+    <desc lang="el">Bundesliga 2026/27. Η Λειψία (4η-22β) παρέμεινε κοντά στην κορυφή με ισοπαλία 2-2 στην έδρα της Φράιμπουργκ και υποδέχεται για τη 12η αγωνιστική τη Μάιντς (12η-13β), που πέτυχε νίκη με ανατροπή 2-1 επί της Ουνιόν εντός. Περιγραφή: Γ. Παπαβασιλείου</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205183000 +0200" stop="20261206003000 +0200" channel="XTV600000605">
@@ -68286,7 +68341,7 @@
   </programme>
   <programme start="20261205163000 +0200" stop="20261205183000 +0200" channel="XTV600000606">
     <title lang="el">Ποδόσφαιρο: Φράιμπουργκ - Χόφενχαϊμ (Ζ)</title>
-    <desc lang="el">Bundesliga 2026/27. Το γερμανικό πρωτάθλημα της Bundesliga αποτελεί ένα από τα θεαματικότερα πρωταθλήματα της Ευρώπης και χαρακτηρίζεται από τον δυναμισμό, τα μεγάλα σκορ και τις αμφίρροπες αναμετρήσεις. Απολαύστε όλους τους αγώνες στα κανάλια Novasports!</desc>
+    <desc lang="el">Bundesliga 2026/27. Η Φράιμπουργκ (3η-23β), που ήρθε ισόπαλη 2-2 με τη Λειψία εντός, και η Χόφενχαϊμ (15η-12β), που προέρχεται από βαριά εντός έδρας ήττα με 4-0 από την Άουγκσμπουργκ, έρχονται αντιμέτωπες στη 12η αγωνιστική. Περιγραφή: Ακ. Κουζούλης</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205183000 +0200" stop="20261205210000 +0200" channel="XTV600000606">
@@ -68586,7 +68641,7 @@
   </programme>
   <programme start="20261205163000 +0200" stop="20261205183000 +0200" channel="XTV600000610">
     <title lang="el">Ποδόσφαιρο: Άουγκσμπουργκ - Κολωνία (Ζ)</title>
-    <desc lang="el">Bundesliga 2026/27. Το γερμανικό πρωτάθλημα της Bundesliga αποτελεί ένα από τα θεαματικότερα πρωταθλήματα της Ευρώπης και χαρακτηρίζεται από τον δυναμισμό, τα μεγάλα σκορ και τις αμφίρροπες αναμετρήσεις. Απολαύστε όλους τους αγώνες στα κανάλια Novasports!</desc>
+    <desc lang="el">Bundesliga 2026/27. Η Άουγκσμπουργκ (8η-15β) και η Κολωνία (10η-13β) έρχονται αντιμέτωπες στη 12η αγωνιστική και προέρχονται από εντυπωσιακές νίκες κόντρα στη Χόφενχαϊμ εκτός με 4-0 και την Έλβερσμπεργκ εντός με 5-0 αντίστοιχα. Περιγραφή: Ν. Παολίνος</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205183000 +0200" stop="20261205223000 +0200" channel="XTV600000610">
@@ -68846,7 +68901,7 @@
   </programme>
   <programme start="20261205163000 +0200" stop="20261205183000 +0200" channel="XTV600000611">
     <title lang="el">Ποδόσφαιρο: Ουνιόν Βερολίνου - Αμβούργο (Ζ)</title>
-    <desc lang="el">Bundesliga 2026/27. Το γερμανικό πρωτάθλημα της Bundesliga αποτελεί ένα από τα θεαματικότερα πρωταθλήματα της Ευρώπης και χαρακτηρίζεται από τον δυναμισμό, τα μεγάλα σκορ και τις αμφίρροπες αναμετρήσεις. Απολαύστε όλους τους αγώνες στα κανάλια Novasports!</desc>
+    <desc lang="el">Bundesliga 2026/27. Η προτελευταία Ουνιόν (17η-7β) προέρχεται από τρεις συνεχόμενες ήττες και συναντά στη 12η αγωνιστική της Bundesliga τo Αμβούργο (14o-13β), που απέσπασε λευκή ισοπαλία κόντρα στην Μπάγερν εντός έδρας. Περιγραφή: Μ. Κατσαφάδος</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261205183000 +0200" stop="20261205223000 +0200" channel="XTV600000611">
@@ -69924,12 +69979,17 @@
     <desc lang="el">Μια ανανεωμένη και ανατρεπτική ενημερωτική εκπομπή που βάζει στο επίκεντρο τον δημόσιο διάλογο. Με δυνατές αποκαλύψεις, αιχμηρό σχολιασμό και συνεντεύξεις, ρίχνει άπλετο φως στις αληθινές ιστορίες πίσω από την επικαιρότητα.</desc>
     <category lang="el">Εκπομπή</category>
   </programme>
-  <programme start="20261204020000 +0200" stop="20261204023000 +0200" channel="XTV100001464">
+  <programme start="20261204020000 +0200" stop="20261204024500 +0200" channel="XTV100001464">
+    <title lang="el">Ο πιο Αδύναμος Κρίκος (Ε)</title>
+    <desc lang="el">Με καυστικό χιούμορ, κλείσιμο ματιού και με βιτριολική ατάκα, το τηλεπαιχνίδι που έχει γίνει pop-culture φαινόμενο σε 46 χώρες, επιστρέφει με νέους κανόνες και διαδικασία.</desc>
+    <category lang="el">Τηλεπαιχνίδι</category>
+  </programme>
+  <programme start="20261204024500 +0200" stop="20261204031500 +0200" channel="XTV100001464">
     <title lang="el">Νυχτερινή Θυρίδα Τηλεπώλησης</title>
     <desc lang="el">Εκπομπή τηλεαγορών.</desc>
     <category lang="el">Τηλεαγορές</category>
   </programme>
-  <programme start="20261204023000 +0200" stop="20261204043000 +0200" channel="XTV100001464">
+  <programme start="20261204031500 +0200" stop="20261204043000 +0200" channel="XTV100001464">
     <title lang="el">Η Υπόσχεση</title>
     <desc lang="el">Η Χάνα φτάνει στο μεγαλοπρεπές παλάτι Λα Προμέσα την ημέρα που ο διάδοχος της οικογένειας Λουχάν, Τομάς παντρεύεται. Η πρώτη της συνάντηση είναι με τον μικρότερο αδερφό του γαμπρού, τον Μανουέλ, όπου και θα ανάψει μία φλόγα μεταξύ τους!</desc>
     <category lang="el">Αισθηματική</category>
@@ -70019,12 +70079,17 @@
     <desc lang="el">Ελληνική κωμική σειρά παραγωγής 1997. Η ζωή τεσσάρων γυναικών, της Μαρίνας, της Κατερίνας, της Γιάννας και της Αλίκης, οι οποίες είναι φίλες από τα παιδικά τους χρόνια.</desc>
     <category lang="el">Κωμωδία</category>
   </programme>
-  <programme start="20261205051500 +0200" stop="20261205091500 +0200" channel="XTV100001464">
+  <programme start="20261205051500 +0200" stop="20261205060000 +0200" channel="XTV100001464">
     <title lang="el">Εικόνες</title>
     <desc lang="el">Η εκπομπή μας ταξιδεύει σε λαμπερές πόλεις, σε ερήμους, σε τόπους μαγικούς. Ο παρουσιαστής Τάσος Δούσης συνδυάζει το ταξίδι με το ρεπορτάζ και μας παρουσιάζει τον τρόπο ζωής κάθε χώρας, την κουλτούρα, τη γνωστή αλλά και την άγνωστη ιστορία της.</desc>
     <category lang="el">Ψυχαγωγική Εκπομπή</category>
   </programme>
-  <programme start="20261205091500 +0200" stop="20261205095000 +0200" channel="XTV100001464">
+  <programme start="20261205060000 +0200" stop="20261205094000 +0200" channel="XTV100001464">
+    <title lang="el">Τώρα Μαζί</title>
+    <desc lang="el">Ρεπορτάζ από την καρδιά των γεγονότων, διεθνείς ανταποκρίσεις, αλλά και καλεσμένοι στο στούντιο από όλο το φάσμα της πολιτικής, οικονομικής και κοινωνικής επικαιρότητας, σχολιάζουν τα γεγονότα και δίνουν απαντήσεις σε κρίσιμα ερωτήματα.</desc>
+    <category lang="el">Εκπομπή</category>
+  </programme>
+  <programme start="20261205094000 +0200" stop="20261205095000 +0200" channel="XTV100001464">
     <title lang="el">Θυρίδα Τηλεπώλησης</title>
     <desc lang="el">Εκπομπή τηλεαγορών.</desc>
     <category lang="el">Τηλεαγορές</category>
@@ -70060,34 +70125,34 @@
     <category lang="el">Τηλεαγορές</category>
   </programme>
   <programme start="20261205163000 +0200" stop="20261205173000 +0200" channel="XTV100001464">
-    <title lang="el">Αν Θυμηθείς τ' Όνειρό μου</title>
-    <desc lang="el">Ελληνική κωμική σειρά παραγωγής 2003. Η ρουτίνα μιας παραδοσιακής γειτονιάς θα δώσει τη θέση της σε μια σειρά από απίστευτες καταστάσεις, όταν ο Βρασίδας ερωτευτεί ένα πανέμορφο κορίτσι.</desc>
-    <category lang="el">Κωμωδία</category>
+    <title lang="el">Ποιος Παίρνει το Κλειδί;</title>
+    <desc lang="el">Τρεις υποψήφιοι ενοικιαστές διεκδικούν το ίδιο ακριβώς σπίτι. Εξερευνούν τους χώρους και καλούνται να αποδείξουν γιατί τους ταιριάζει, σε μια συναρπαστική διεκδίκηση γεμάτη συναισθήματα και ανατροπές!</desc>
+    <category lang="el">Τηλεπαιχνίδι</category>
   </programme>
   <programme start="20261205173000 +0200" stop="20261205184500 +0200" channel="XTV100001464">
-    <title lang="el">Εικόνες</title>
-    <desc lang="el">Η εκπομπή μας ταξιδεύει σε λαμπερές πόλεις, σε ερήμους, σε τόπους μαγικούς. Ο παρουσιαστής Τάσος Δούσης συνδυάζει το ταξίδι με το ρεπορτάζ και μας παρουσιάζει τον τρόπο ζωής κάθε χώρας, την κουλτούρα, τη γνωστή αλλά και την άγνωστη ιστορία της.</desc>
+    <title lang="el">Happy Hours</title>
+    <desc lang="el">Προτάσεις ελεύθερου χρόνου για όλη την οικογένεια. Έμφαση στις αυθόρμητες στιγμές χαράς, στις νέες αφίξεις και στις μικρές αποδράσεις. Ένα τηλεοπτικό πρόγραμμα γεμάτο ένταση, ρυθμό και εικόνες από τα πιο εμβληματικά και cool σημεία.</desc>
     <category lang="el">Ψυχαγωγική Εκπομπή</category>
   </programme>
-  <programme start="20261205184500 +0200" stop="20261205200000 +0200" channel="XTV100001464">
+  <programme start="20261205184500 +0200" stop="20261205195000 +0200" channel="XTV100001464">
     <title lang="el">Open News</title>
     <desc lang="el">Το δελτίο ειδήσεων του σταθμού έχει κεντρικό ρόλο στην ενημέρωση του πολίτη με αξιοπιστία και συνέπεια. Η πολυθεματικότητα, η ασύγκριτη τεχνολογία, η ταχύτητα της είδησης και το έγκυρο δυναμικό των δημοσιογράφων του σταθμού, αποτελούν τη δομή του καθημερινού δελτίου.</desc>
     <category lang="el">Ειδήσεις</category>
   </programme>
-  <programme start="20261205200000 +0200" stop="20261205211500 +0200" channel="XTV100001464">
-    <title lang="el">Εικόνες</title>
-    <desc lang="el">Η εκπομπή μάς ταξιδεύει σε λαμπερές πόλεις, σε ερήμους, σε τόπους μαγικούς. Ο παρουσιαστής Τάσος Δούσης συνδυάζει το ταξίδι με το ρεπορτάζ και μας παρουσιάζει τον τρόπο ζωής κάθε χώρας, την κουλτούρα, τη γνωστή αλλά και την άγνωστη ιστορία της.</desc>
-    <category lang="el">Ψυχαγωγική Εκπομπή</category>
+  <programme start="20261205195000 +0200" stop="20261205210000 +0200" channel="XTV100001464">
+    <title lang="el">Ο πιο Αδύναμος Κρίκος</title>
+    <desc lang="el">Με καυστικό χιούμορ, κλείσιμο ματιού και με βιτριολική ατάκα, το τηλεπαιχνίδι που έχει γίνει pop-culture φαινόμενο σε 46 χώρες, επιστρέφει με νέους κανόνες και διαδικασία.</desc>
+    <category lang="el">Τηλεπαιχνίδι</category>
   </programme>
-  <programme start="20261205211500 +0200" stop="20261205234500 +0200" channel="XTV100001464">
-    <title lang="el">Ταινία</title>
-    <desc lang="el">Ταινία. (150')</desc>
-    <category lang="el">Ταινία</category>
+  <programme start="20261205210000 +0200" stop="20261205233000 +0200" channel="XTV100001464">
+    <title lang="el">Ντιουκς</title>
+    <desc lang="el">Τα ξαδέλφια, Μπο και Λουκ Ντιουκ, με τη βοήθεια του θείου τους και της ξαδέρφης τους, αγωνίζονται να σώσουν τη φάρμα τους από τα χέρια του άπληστου Μπος Χογκ. (100')</desc>
+    <category lang="el">Περιπέτεια</category>
   </programme>
-  <programme start="20261205234500 +0200" stop="20261206032000 +0200" channel="XTV100001464">
-    <title lang="el">Ταινία</title>
-    <desc lang="el">Ταινία. (215')</desc>
-    <category lang="el">Ταινία</category>
+  <programme start="20261205233000 +0200" stop="20261206020000 +0200" channel="XTV100001464">
+    <title lang="el">Ο Σύμβουλος</title>
+    <desc lang="el">Ένας επιτυχημένος υπάλληλος σε εταιρεία εύρεσης εργασίας είναι έτοιμος να κάνει το μεγάλο άλμα και να κατακτήσει μια υψηλή θέση. Ένα απρόοπτο οικογενειακό συμβάν, όμως, τον αναγκάζει να αναθεωρήσει τις προτεραιότητες στη ζωή του. (106')</desc>
+    <category lang="el">Δραματική</category>
   </programme>
   <programme start="20261207020000 +0200" stop="20261207023000 +0200" channel="XTV100001464">
     <title lang="el">Νυχτερινή Θυρίδα Τηλεπώλησης</title>

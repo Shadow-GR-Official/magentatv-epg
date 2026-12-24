@@ -4164,45 +4164,85 @@
     <desc lang="el">Διαφορετικές συνεντεύξεις, διαφορετικές προσεγγίσεις, διαφορετικές συζητήσεις. Ερωτήσεις και απαντήσεις εφ' όλης της ύλης με πρόσωπα που κυριαρχούν στην επικαιρότητα.</desc>
     <category lang="el">Ψυχαγωγική Εκπομπή</category>
   </programme>
-  <programme start="20261230000000 +0200" stop="20261230040000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
-  </programme>
   <programme start="20261230010000 +0200" stop="20261230030000 +0200" channel="XTV100002365">
     <title lang="el">Christmas in the Highlands</title>
     <desc lang="el">Στη διάρκεια των Χριστουγέννων, μια υπεύθυνη πωλήσεων από τη Νέα Υόρκη στέλνεται στη Σκοτία για να εξαγοράσει τα δικαιώματα παρασκευής ενός σπάνιου αρώματος από έναν γοητευτικό κόμη... και μια ρομαντική ιστορία αγάπης ξεκινά. (85')</desc>
     <category lang="el">Αισθηματική</category>
   </programme>
-  <programme start="20261230040000 +0200" stop="20261230080000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261230030000 +0200" stop="20261230040000 +0200" channel="XTV100002365">
+    <title lang="el">Damages</title>
+    <desc lang="el">Δικαστικό θρίλερ αμερικανικής παραγωγής. Η σειρά μας μεταφέρει σε έναν κόσμο γεμάτο διαφθορά, εκβιασμούς και δωροδοκίες. Πρωταγωνίστρια είναι η αυστηρή και αδίστακτη μεγαλοδικηγόρος Πάτι Χιούζ, που κάνει τα πάντα για να χτυπήσει τη διαφθορά.</desc>
+    <category lang="el">Μυστηρίου</category>
   </programme>
-  <programme start="20261230080000 +0200" stop="20261230120000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261230040000 +0200" stop="20261230060000 +0200" channel="XTV100002365">
+    <title lang="el">Pure Action Show</title>
+    <desc lang="el">Η εκπομπή αυτή αφορά αθλητικά γεγονότα και παρουσίαση αθλημάτων. Σε κάθε επεισόδιο θα παρουσιάζεται ξεχωριστό event που θα επικεντρώνεται στις καλύτερες στιγμές. Στόχος είναι να παρουσιάζονται όλες οι ιδιαιτερότητες κάθε αθλήματος.</desc>
+    <category lang="el">Εκπομπή</category>
   </programme>
-  <programme start="20261230120000 +0200" stop="20261230160000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261230060000 +0200" stop="20261230095000 +0200" channel="XTV100002365">
+    <title lang="el">Πρωινή Ζώνη</title>
+    <desc lang="el">Ο Νίκος Υποφάντης και η Αλεξάνδρα Καϋμένου μάς λένε την πρώτη καλημέρα. Πάντα με αμεσότητα, εγκυρότητα, δυναμισμό και χιούμορ περιγράφουν, αποκαλύπτουν και αναλύουν όλα τα γεγονότα από την Ελλάδα και τον κόσμο.</desc>
+    <category lang="el">Εκπομπή</category>
   </programme>
-  <programme start="20261230160000 +0200" stop="20261230200000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261230095000 +0200" stop="20261230130000 +0200" channel="XTV100002365">
+    <title lang="el">Action Τώρα</title>
+    <desc lang="el">Ο,τι συμβαίνει στην Ελλάδα και τον κόσμο, αυτή την στιγμή. Ζωντανές συνδέσεις - συνεντεύξεις με τα πρόσωπα της επικαιρότητας. Παρουσιαστές: Ντόρα Κουτροκόη - Γιώργος Γρηγοριάδης.</desc>
+    <category lang="el">Εκπομπή</category>
   </programme>
-  <programme start="20261230200000 +0200" stop="20261231000000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261230130000 +0200" stop="20261230140000 +0200" channel="XTV100002365">
+    <title lang="el">Μεσημεριανό Δελτίο Ειδήσεων</title>
+    <desc lang="el">#ACTIONNEWS. Παρακολουθήστε τις ειδήσεις.</desc>
+    <category lang="el">Ειδήσεις</category>
   </programme>
-  <programme start="20261231000000 +0200" stop="20261231040000 +0200" channel="XTV100002365">
-    <title lang="el">ACTION24</title>
-    <desc lang="el">Απολαύστε αγώνες σε αποκλειστικότητα, άμεση αθλητική ενημέρωση αλλά και ψυχαγωγία από το ACTION24, το μοναδικό ελεύθερο αθλητικό κανάλι στην Αττική.</desc>
-    <category lang="el">Special</category>
+  <programme start="20261230140000 +0200" stop="20261230150000 +0200" channel="XTV100002365">
+    <title lang="el">The Rookies</title>
+    <desc lang="el">Μια δημοφιλής και αγαπημένη αμερικάνικη σειρά, με ήρωες τρείς νεαρούς αστυνομικούς σε μια πόλη της Νότιας Καλιφόρνιας.</desc>
+    <category lang="el">Αστυνομική</category>
+  </programme>
+  <programme start="20261230150000 +0200" stop="20261230170000 +0200" channel="XTV100002365">
+    <title lang="el">Πού να Βρεις την Αγάπη</title>
+    <desc lang="el">Δύο επιχειρηματικοί αντίπαλοι, ένας ιδιοκτήτης καφέ και ένα στέλεχος μεγάλης αλυσίδας, γίνονται κατά λάθος φίλοι μέσω αλληλογραφίας όταν ο καθένας ενεργεί για λογαριασμό των φίλων του και άθελά του νιώθει έλξη ο ένας για τον άλλον. (120')</desc>
+    <category lang="el">Κομεντί</category>
+  </programme>
+  <programme start="20261230170000 +0200" stop="20261230180000 +0200" channel="XTV100002365">
+    <title lang="el">Θα Φας Καλά</title>
+    <desc lang="el">Ο Σωτήρης Καλυβάτσης μπαίνει στις κουζίνες των εστιατορίων που φτιάχνουν τα καλύτερα φαγητά της πόλης και κάθεται στα τραπέζια με τους πελάτες για να δοκιμάσει το φαγητό τους και να σας συστήσει τους κρυφούς γαστρονομικούς θησαυρούς.</desc>
+    <category lang="el">Ψυχαγωγική Εκπομπή</category>
+  </programme>
+  <programme start="20261230180000 +0200" stop="20261230185000 +0200" channel="XTV100002365">
+    <title lang="el">Αθλητική Ανασκόπηση</title>
+    <desc lang="el">Το Action24 θυμίζει με τον Σταύρο Κουράκο τις κορυφαίες ελληνικές και παγκόσμιες αθλητικές στιγμές του 2026: το χρυσό της Εθνικής πόλο ανδρών, την Ευρωλίγκα του Ολυμπιακού, το Μουντιάλ της Ισπανίας και το 'αντίο' του Μέσι στην Αργεντινή.</desc>
+    <category lang="el">Εκπομπή</category>
+  </programme>
+  <programme start="20261230185000 +0200" stop="20261230195000 +0200" channel="XTV100002365">
+    <title lang="el">Βραδινό Δελτίο Ειδήσεων</title>
+    <desc lang="el">Παρακολουθήστε τα κυριότερα γεγονότα από την ελληνική και διεθνή ειδησεογραφία.</desc>
+    <category lang="el">Ειδήσεις</category>
+  </programme>
+  <programme start="20261230195000 +0200" stop="20261230200000 +0200" channel="XTV100002365">
+    <title lang="el">Δελτίο Καιρού</title>
+    <desc lang="el">Παρακολουθήστε τις προβλέψεις για τον καιρό.</desc>
+    <category lang="el">Ειδήσεις</category>
+  </programme>
+  <programme start="20261230200000 +0200" stop="20261230220000 +0200" channel="XTV100002365">
+    <title lang="el">Επόμενη Κίνηση</title>
+    <desc lang="el">Τρεις έμπειροι δημοσιογράφοι, με μακρά διαδρομή στην ενημέρωση και βαθιά γνώση της πολιτικής και κοινωνικής επικαιρότητας, ενώνουν τη δημοσιογραφική τους ματιά και δίνουν το στίγμα της ημέρας.</desc>
+    <category lang="el">Εκπομπή</category>
+  </programme>
+  <programme start="20261230220000 +0200" stop="20261231000000 +0200" channel="XTV100002365">
+    <title lang="el">Πίσω Από Τις Γραμμές</title>
+    <desc lang="el">Ο Γιώργος Πιέρρος και οι Ελένη Kαλογεροπούλου και Δημήτρης Τάκης, αποκαλύπτουν, αναλύουν και... συγκρούονται πάντα 'πίσω από τις γραμμές'. Οι έμπειροι δημοσιογράφοι καταθέτουν κάθε βράδυ τις πληροφορίες και το ρεπορτάζ.</desc>
+    <category lang="el">Εκπομπή</category>
+  </programme>
+  <programme start="20261231000000 +0200" stop="20261231010000 +0200" channel="XTV100002365">
+    <title lang="el">Καλύτερα Αργά</title>
+    <desc lang="el">Διαφορετικές συνεντεύξεις, διαφορετικές προσεγγίσεις, διαφορετικές συζητήσεις. Ερωτήσεις και απαντήσεις εφ' όλης της ύλης με πρόσωπα που κυριαρχούν στην επικαιρότητα.</desc>
+    <category lang="el">Ψυχαγωγική Εκπομπή</category>
+  </programme>
+  <programme start="20261231010000 +0200" stop="20261231030000 +0200" channel="XTV100002365">
+    <title lang="el">A Honeymoon to Remember</title>
+    <desc lang="el">Όταν ο μνηστήρας της την παρατάει λίγο πριν από τον γάμο, μια νεαρή κοπέλα αποφασίζει να κάνει μήνα του μέλιτος... μόνη της. Σύντομα μια νέα γνωριμία τη γεμίζει χαρά, μέχρι που εμφανίζεται ξανά ο πρώην της για να τη διεκδικήσει! (85')</desc>
+    <category lang="el">Ρομαντική Κομεντί</category>
   </programme>
   <programme start="20261223000000 +0200" stop="20261223040000 +0200" channel="XTV100003246">
     <title lang="el">Al Arabiya</title>
@@ -65125,13 +65165,13 @@
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261230194500 +0200" stop="20261230214500 +0200" channel="XTV100001071">
-    <title lang="el">Ποδόσφαιρο: Νταντί Γιουνάιτεντ - Σέλτικ (Ζ)</title>
-    <desc lang="el">William Hill Scottish Premiership 2026-27. 21η Αγωνιστική.  Περιγραφή: Ανδρέας Σερεβέτας.</desc>
+    <title lang="el">Ποδόσφαιρο: Μονακό - Φράιμπουργκ</title>
+    <desc lang="el">UEFA Conference League 2026-27. League Phase, 2η Αγωνιστική.  Περιγραφή: Πάρης Τσελεπίδης.</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261230214500 +0200" stop="20261230234500 +0200" channel="XTV100001071">
-    <title lang="el">Ποδόσφαιρο: Μονακό - Φράιμπουργκ</title>
-    <desc lang="el">UEFA Conference League 2026-27. League Phase, 2η Αγωνιστική.  Περιγραφή: Πάρης Τσελεπίδης.</desc>
+    <title lang="el">Ποδόσφαιρο: Νταντί Γιουνάιτεντ - Σέλτικ (Ζ)</title>
+    <desc lang="el">William Hill Scottish Premiership 2026-27. 21η Αγωνιστική.  Περιγραφή: Ανδρέας Σερεβέτας.</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261230234500 +0200" stop="20261231000000 +0200" channel="XTV100001071">
@@ -67000,13 +67040,13 @@
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261230213000 +0200" stop="20261230233000 +0200" channel="XTV100001072">
-    <title lang="el">Ποδόσφαιρο: Ρέιντζερς - Αμπερντίν</title>
-    <desc lang="el">Premier Sports Cup 2026-27. 1ος Ημιτελικός.  Περιγραφή: Βασίλης Βουτσινάς.</desc>
+    <title lang="el">Ποδόσφαιρο: Σέφιλντ Γιουνάιτεντ - Μίντλεσμπρο</title>
+    <desc lang="el">Sky Bet EFL Championship 2026-27. 23η Αγωνιστική.  Περιγραφή: Γιώργος Θαναηλάκης.</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261230233000 +0200" stop="20261231013000 +0200" channel="XTV100001072">
-    <title lang="el">Ποδόσφαιρο: Νταντί Γιουνάιτεντ - Σέλτικ</title>
-    <desc lang="el">William Hill Scottish Premiership 2026-27. 21η Αγωνιστική.  Περιγραφή: Ανδρέας Σερεβέτας.</desc>
+    <title lang="el">Ποδόσφαιρο: Ρέιντζερς - Αμπερντίν</title>
+    <desc lang="el">Premier Sports Cup 2026-27. 1ος Ημιτελικός.  Περιγραφή: Βασίλης Βουτσινάς.</desc>
     <category lang="el">Ποδόσφαιρο</category>
   </programme>
   <programme start="20261231013000 +0200" stop="20261231033000 +0200" channel="XTV100001072">
